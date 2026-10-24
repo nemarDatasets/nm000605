@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "OSF jaq8e contributors (wenyuan)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.cortex.2025.02.015",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000605",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000605",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Speech envelope tracking in Heschl's gyrus and STG: preprocessed SEEG (OSF jaq8e) - private NEMAR copy, derivative",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "16.77 GB (70 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 participants listening to speech, released with a study of the linear phase property of speech envelope tracking responses in Heschl's gyrus and the superior temporal gyrus. Data are sampled at 128 Hz, with 8 speech trials concatenated per participant. Contacts with and without epileptic spikes are marked, and the speech envelope is included as a channel. Contact coordinates are provided where available.",
+  "methods_description": "Authors preprocessed the SEEG signals and concatenated 8 speech trials per subject. Contacts with epileptic spikes were separated from those without. The sampling rate is not stated in the release; it is inferred as 128 Hz because the array lengths match the speech envelope (fs = 128) and the summed trial durations. The data were converted to BrainVision float32 format with the speech envelope added as a MISC channel, and trial boundaries are given in events.tsv. Electrode coordinates are provided as released; the coordinate space is not stated in the source release.",
+  "keywords": [
+    {
+      "term": "SEEG"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "speech envelope tracking"
+    },
+    {
+      "term": "Heschl's gyrus"
+    },
+    {
+      "term": "superior temporal gyrus"
+    },
+    {
+      "term": "Auditory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
+    },
+    {
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
+    }
+  ],
+  "source_hash": "97b8ff575a34c6f03a464ed6d4a442123211a4217e74deac17ca7c39432a733c"
+}
