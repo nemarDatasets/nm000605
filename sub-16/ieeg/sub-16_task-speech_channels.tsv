@@ -1,0 +1,141 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+LH6	SEEG	n/a	n/a	n/a	128.0	n/a	LH	good	n/a	release TMP-sub16_pre row 1; L middle-temporal / dorsoposterior
+LH7	SEEG	n/a	n/a	n/a	128.0	n/a	LH	good	n/a	release TMP-sub16_pre row 2; L middle-temporal / dorsoposterior
+LH8	SEEG	n/a	n/a	n/a	128.0	n/a	LH	good	n/a	release TMP-sub16_pre row 3; L middle-temporal / dorsoposterior
+LH9	SEEG	n/a	n/a	n/a	128.0	n/a	LH	good	n/a	release TMP-sub16_pre row 4; L superior-temporal / middle
+LH10	SEEG	n/a	n/a	n/a	128.0	n/a	LH	good	n/a	release TMP-sub16_pre row 5; L superior-temporal / middle
+LH11	SEEG	n/a	n/a	n/a	128.0	n/a	LH	good	n/a	release TMP-sub16_pre row 6; L middle-temporal / anterior
+LH12	SEEG	n/a	n/a	n/a	128.0	n/a	LH	good	n/a	release TMP-sub16_pre row 7; L middle-temporal / anterior
+LI1	SEEG	n/a	n/a	n/a	128.0	n/a	LI	good	n/a	release TMP-sub16_pre row 8; L insula / anterior
+LI2	SEEG	n/a	n/a	n/a	128.0	n/a	LI	good	n/a	release TMP-sub16_pre row 9; L insula / anterior
+LI3	SEEG	n/a	n/a	n/a	128.0	n/a	LI	good	n/a	release TMP-sub16_pre row 10; L pars-opercularis / inferior
+LI4	SEEG	n/a	n/a	n/a	128.0	n/a	LI	good	n/a	release TMP-sub16_pre row 11; L pars-opercularis / inferior
+LI5	SEEG	n/a	n/a	n/a	128.0	n/a	LI	good	n/a	release TMP-sub16_pre row 12; L pars-opercularis / inferior
+LI6	SEEG	n/a	n/a	n/a	128.0	n/a	LI	good	n/a	release TMP-sub16_pre row 13; L pars-opercularis / inferior
+LI7	SEEG	n/a	n/a	n/a	128.0	n/a	LI	good	n/a	release TMP-sub16_pre row 14; L pars-opercularis / inferior
+LI8	SEEG	n/a	n/a	n/a	128.0	n/a	LI	good	n/a	release TMP-sub16_pre row 15; L pars-opercularis / inferior
+LO1	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 16; L rectus / n/a
+LO2	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 17; L middle-orbitofrontal / n/a
+LO3	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 18; L middle-orbitofrontal / n/a
+LO4	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 19; L posterior-orbitofrontal / n/a
+LO5	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 20; L posterior-orbitofrontal / n/a
+LO6	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 21; L posterior-orbitofrontal / n/a
+LO7	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 22; L lateral-orbitofrontal / posterior
+LO8	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 23; L lateral-orbitofrontal / posterior
+LO9	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 24; L lateral-orbitofrontal / posterior
+LO10	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 25; L anterior-orbitofrontal / n/a
+LO11	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 26; L pars-orbitalis / n/a
+LO12	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 27; L pars-orbitalis / n/a
+LO13	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 28; L pars-triangularis / anterior
+LO14	SEEG	n/a	n/a	n/a	128.0	n/a	LO	good	n/a	release TMP-sub16_pre row 29; L pars-triangularis / anterior
+RA4	SEEG	n/a	n/a	n/a	128.0	n/a	RA	good	n/a	release TMP-sub16_pre row 30; R temporal-pole / n/a
+RA5	SEEG	n/a	n/a	n/a	128.0	n/a	RA	good	n/a	release TMP-sub16_pre row 31; R temporal-pole / n/a
+RA6	SEEG	n/a	n/a	n/a	128.0	n/a	RA	good	n/a	release TMP-sub16_pre row 32; R temporal-pole / n/a
+RC1	SEEG	n/a	n/a	n/a	128.0	n/a	RC	good	n/a	release TMP-sub16_pre row 33; R insula / anterior
+RC2	SEEG	n/a	n/a	n/a	128.0	n/a	RC	good	n/a	release TMP-sub16_pre row 34; R precentral / inferior
+RC3	SEEG	n/a	n/a	n/a	128.0	n/a	RC	good	n/a	release TMP-sub16_pre row 35; R precentral / inferior
+RC4	SEEG	n/a	n/a	n/a	128.0	n/a	RC	good	n/a	release TMP-sub16_pre row 36; R precentral / inferior
+RC5	SEEG	n/a	n/a	n/a	128.0	n/a	RC	good	n/a	release TMP-sub16_pre row 37; R precentral / inferior
+RC6	SEEG	n/a	n/a	n/a	128.0	n/a	RC	good	n/a	release TMP-sub16_pre row 38; R precentral / inferior
+RC7	SEEG	n/a	n/a	n/a	128.0	n/a	RC	good	n/a	release TMP-sub16_pre row 39; R precentral / inferior
+RC8	SEEG	n/a	n/a	n/a	128.0	n/a	RC	good	n/a	release TMP-sub16_pre row 40; R precentral / inferior
+RC9	SEEG	n/a	n/a	n/a	128.0	n/a	RC	good	n/a	release TMP-sub16_pre row 41; R precentral / inferior
+RC10	SEEG	n/a	n/a	n/a	128.0	n/a	RC	good	n/a	release TMP-sub16_pre row 42; R precentral / inferior
+RF1	SEEG	n/a	n/a	n/a	128.0	n/a	RF	good	n/a	release TMP-sub16_pre row 43; R fusiform / anterior
+RF2	SEEG	n/a	n/a	n/a	128.0	n/a	RF	good	n/a	release TMP-sub16_pre row 44; R fusiform / anterior
+RF3	SEEG	n/a	n/a	n/a	128.0	n/a	RF	good	n/a	release TMP-sub16_pre row 45; R fusiform / anterior
+RF4	SEEG	n/a	n/a	n/a	128.0	n/a	RF	good	n/a	release TMP-sub16_pre row 46; R fusiform / anterior
+RF5	SEEG	n/a	n/a	n/a	128.0	n/a	RF	good	n/a	release TMP-sub16_pre row 47; R inferior-temporal / anterior
+RF6	SEEG	n/a	n/a	n/a	128.0	n/a	RF	good	n/a	release TMP-sub16_pre row 48; R inferior-temporal / middle
+RF7	SEEG	n/a	n/a	n/a	128.0	n/a	RF	good	n/a	release TMP-sub16_pre row 49; R inferior-temporal / middle
+RF8	SEEG	n/a	n/a	n/a	128.0	n/a	RF	good	n/a	release TMP-sub16_pre row 50; R inferior-temporal / middle
+RF9	SEEG	n/a	n/a	n/a	128.0	n/a	RF	good	n/a	release TMP-sub16_pre row 51; R middle-temporal / middle
+RF10	SEEG	n/a	n/a	n/a	128.0	n/a	RF	good	n/a	release TMP-sub16_pre row 52; R middle-temporal / middle
+RG1	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 53; R fusiform / posterior
+RG2	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 54; R lingual / anterior
+RG3	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 55; R fusiform / posterior
+RG6	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 56; R middle-temporal / ventroposterior
+RG7	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 57; R middle-temporal / ventroposterior
+RG8	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 58; R middle-temporal / ventroposterior
+RG9	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 59; R middle-temporal / dorsoposterior
+RG10	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 60; R middle-temporal / dorsoposterior
+RG11	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 61; R superior-temporal / middle
+RG12	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 62; R superior-temporal / middle
+RG13	SEEG	n/a	n/a	n/a	128.0	n/a	RG	good	n/a	release TMP-sub16_pre row 63; R superior-temporal / middle
+RH2	SEEG	n/a	n/a	n/a	128.0	n/a	RH	good	n/a	release TMP-sub16_pre row 64; R parahippocampal / n/a
+RH3	SEEG	n/a	n/a	n/a	128.0	n/a	RH	good	n/a	release TMP-sub16_pre row 65; R parahippocampal / n/a
+RH4	SEEG	n/a	n/a	n/a	128.0	n/a	RH	good	n/a	release TMP-sub16_pre row 66; R fusiform / anterior
+RH6	SEEG	n/a	n/a	n/a	128.0	n/a	RH	good	n/a	release TMP-sub16_pre row 67; R superior-temporal / middle
+RH7	SEEG	n/a	n/a	n/a	128.0	n/a	RH	good	n/a	release TMP-sub16_pre row 68; R superior-temporal / middle
+RH8	SEEG	n/a	n/a	n/a	128.0	n/a	RH	good	n/a	release TMP-sub16_pre row 69; R superior-temporal / middle
+RH9	SEEG	n/a	n/a	n/a	128.0	n/a	RH	good	n/a	release TMP-sub16_pre row 70; R middle-temporal / anterior
+RH10	SEEG	n/a	n/a	n/a	128.0	n/a	RH	good	n/a	release TMP-sub16_pre row 71; R middle-temporal / anterior
+RI1	SEEG	n/a	n/a	n/a	128.0	n/a	RI	good	n/a	release TMP-sub16_pre row 72; R insula / anterior
+RI2	SEEG	n/a	n/a	n/a	128.0	n/a	RI	good	n/a	release TMP-sub16_pre row 73; R insula / anterior
+RI3	SEEG	n/a	n/a	n/a	128.0	n/a	RI	good	n/a	release TMP-sub16_pre row 74; R pars-opercularis / inferior
+RI4	SEEG	n/a	n/a	n/a	128.0	n/a	RI	good	n/a	release TMP-sub16_pre row 75; R pars-opercularis / inferior
+RI5	SEEG	n/a	n/a	n/a	128.0	n/a	RI	good	n/a	release TMP-sub16_pre row 76; R pars-opercularis / inferior
+RI6	SEEG	n/a	n/a	n/a	128.0	n/a	RI	good	n/a	release TMP-sub16_pre row 77; R pars-opercularis / inferior
+RI7	SEEG	n/a	n/a	n/a	128.0	n/a	RI	good	n/a	release TMP-sub16_pre row 78; R pars-triangularis / posterior
+RI8	SEEG	n/a	n/a	n/a	128.0	n/a	RI	good	n/a	release TMP-sub16_pre row 79; R pars-triangularis / posterior
+RI9	SEEG	n/a	n/a	n/a	128.0	n/a	RI	good	n/a	release TMP-sub16_pre row 80; R pars-triangularis / posterior
+RI10	SEEG	n/a	n/a	n/a	128.0	n/a	RI	good	n/a	release TMP-sub16_pre row 81; R pars-triangularis / posterior
+RJ4	SEEG	n/a	n/a	n/a	128.0	n/a	RJ	good	n/a	release TMP-sub16_pre row 82; R fusiform / anterior
+RJ5	SEEG	n/a	n/a	n/a	128.0	n/a	RJ	good	n/a	release TMP-sub16_pre row 83; R fusiform / anterior
+RJ10	SEEG	n/a	n/a	n/a	128.0	n/a	RJ	good	n/a	release TMP-sub16_pre row 84; R middle-temporal / middle
+RJ11	SEEG	n/a	n/a	n/a	128.0	n/a	RJ	good	n/a	release TMP-sub16_pre row 85; R middle-temporal / middle
+RJ12	SEEG	n/a	n/a	n/a	128.0	n/a	RJ	good	n/a	release TMP-sub16_pre row 86; R middle-temporal / middle
+RO1	SEEG	n/a	n/a	n/a	128.0	n/a	RO	good	n/a	release TMP-sub16_pre row 87; R rectus / n/a
+RO2	SEEG	n/a	n/a	n/a	128.0	n/a	RO	good	n/a	release TMP-sub16_pre row 88; R middle-orbitofrontal / n/a
+RO3	SEEG	n/a	n/a	n/a	128.0	n/a	RO	good	n/a	release TMP-sub16_pre row 89; R middle-orbitofrontal / n/a
+RO4	SEEG	n/a	n/a	n/a	128.0	n/a	RO	good	n/a	release TMP-sub16_pre row 90; R posterior-orbitofrontal / n/a
+RO5	SEEG	n/a	n/a	n/a	128.0	n/a	RO	good	n/a	release TMP-sub16_pre row 91; R posterior-orbitofrontal / n/a
+RO13	SEEG	n/a	n/a	n/a	128.0	n/a	RO	good	n/a	release TMP-sub16_pre row 92; R pars-triangularis / anterior
+RO14	SEEG	n/a	n/a	n/a	128.0	n/a	RO	good	n/a	release TMP-sub16_pre row 93; R pars-triangularis / anterior
+RO15	SEEG	n/a	n/a	n/a	128.0	n/a	RO	good	n/a	release TMP-sub16_pre row 94; R pars-triangularis / anterior
+RP3	SEEG	n/a	n/a	n/a	128.0	n/a	RP	good	n/a	release TMP-sub16_pre row 95; R cingulate / anterior
+RP4	SEEG	n/a	n/a	n/a	128.0	n/a	RP	good	n/a	release TMP-sub16_pre row 96; R superior-frontal / anterior
+RP7	SEEG	n/a	n/a	n/a	128.0	n/a	RP	good	n/a	release TMP-sub16_pre row 97; R transverse-frontal / lateral
+RP8	SEEG	n/a	n/a	n/a	128.0	n/a	RP	good	n/a	release TMP-sub16_pre row 98; R transverse-frontal / lateral
+RP9	SEEG	n/a	n/a	n/a	128.0	n/a	RP	good	n/a	release TMP-sub16_pre row 99; R transverse-frontal / lateral
+RP10	SEEG	n/a	n/a	n/a	128.0	n/a	RP	good	n/a	release TMP-sub16_pre row 100; R middle-frontal / anterior
+RT1	SEEG	n/a	n/a	n/a	128.0	n/a	RT	good	n/a	release TMP-sub16_pre row 101; R insula / posterior
+RT2	SEEG	n/a	n/a	n/a	128.0	n/a	RT	good	n/a	release TMP-sub16_pre row 102; R insula / posterior
+RT3	SEEG	n/a	n/a	n/a	128.0	n/a	RT	good	n/a	release TMP-sub16_pre row 103; R insula / posterior
+RT4	SEEG	n/a	n/a	n/a	128.0	n/a	RT	good	n/a	release TMP-sub16_pre row 104; R insula / posterior
+RT5	SEEG	n/a	n/a	n/a	128.0	n/a	RT	good	n/a	release TMP-sub16_pre row 105; R insula / posterior
+RT6	SEEG	n/a	n/a	n/a	128.0	n/a	RT	good	n/a	release TMP-sub16_pre row 106; R insula / posterior
+RT7	SEEG	n/a	n/a	n/a	128.0	n/a	RT	good	n/a	release TMP-sub16_pre row 107; R insula / posterior
+RT8	SEEG	n/a	n/a	n/a	128.0	n/a	RT	good	n/a	release TMP-sub16_pre row 108; R insula / posterior
+RV1	SEEG	n/a	n/a	n/a	128.0	n/a	RV	good	n/a	release TMP-sub16_pre row 109; R posterior-orbitofrontal / n/a
+RV2	SEEG	n/a	n/a	n/a	128.0	n/a	RV	good	n/a	release TMP-sub16_pre row 110; R temporal-pole / n/a
+RV5	SEEG	n/a	n/a	n/a	128.0	n/a	RV	good	n/a	release TMP-sub16_pre row 111; R temporal-pole / n/a
+RV6	SEEG	n/a	n/a	n/a	128.0	n/a	RV	good	n/a	release TMP-sub16_pre row 112; R temporal-pole / n/a
+RV7	SEEG	n/a	n/a	n/a	128.0	n/a	RV	good	n/a	release TMP-sub16_pre row 113; R temporal-pole / n/a
+RV8	SEEG	n/a	n/a	n/a	128.0	n/a	RV	good	n/a	release TMP-sub16_pre row 114; R temporal-pole / n/a
+RW1	SEEG	n/a	n/a	n/a	128.0	n/a	RW	good	n/a	release TMP-sub16_pre row 115; R superior-temporal / anterior
+RW2	SEEG	n/a	n/a	n/a	128.0	n/a	RW	good	n/a	release TMP-sub16_pre row 116; R superior-temporal / anterior
+RW3	SEEG	n/a	n/a	n/a	128.0	n/a	RW	good	n/a	release TMP-sub16_pre row 117; R superior-temporal / middle
+RW4	SEEG	n/a	n/a	n/a	128.0	n/a	RW	good	n/a	release TMP-sub16_pre row 118; R superior-temporal / middle
+RW5	SEEG	n/a	n/a	n/a	128.0	n/a	RW	good	n/a	release TMP-sub16_pre row 119; R superior-temporal / middle
+RW6	SEEG	n/a	n/a	n/a	128.0	n/a	RW	good	n/a	release TMP-sub16_pre row 120; R superior-temporal / middle
+RW7	SEEG	n/a	n/a	n/a	128.0	n/a	RW	good	n/a	release TMP-sub16_pre row 121; R superior-temporal / middle
+RW8	SEEG	n/a	n/a	n/a	128.0	n/a	RW	good	n/a	release TMP-sub16_pre row 122; R superior-temporal / middle
+RA1	SEEG	n/a	n/a	n/a	128.0	n/a	RA	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 1; R parahippocampal / n/a
+RA2	SEEG	n/a	n/a	n/a	128.0	n/a	RA	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 2; R temporal-pole / n/a
+RA7	SEEG	n/a	n/a	n/a	128.0	n/a	RA	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 3; R superior-temporal / anterior
+RA8	SEEG	n/a	n/a	n/a	128.0	n/a	RA	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 4; R temporal-pole / n/a
+RA9	SEEG	n/a	n/a	n/a	128.0	n/a	RA	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 5; R temporal-pole / n/a
+RA10	SEEG	n/a	n/a	n/a	128.0	n/a	RA	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 6; R temporal-pole / n/a
+RP1	SEEG	n/a	n/a	n/a	128.0	n/a	RP	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 7; R cingulate / anterior
+RP2	SEEG	n/a	n/a	n/a	128.0	n/a	RP	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 8; R cingulate / anterior
+RO6	SEEG	n/a	n/a	n/a	128.0	n/a	RO	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 9; R posterior-orbitofrontal / n/a
+RO7	SEEG	n/a	n/a	n/a	128.0	n/a	RO	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 10; R pars-orbitalis / n/a
+RO8	SEEG	n/a	n/a	n/a	128.0	n/a	RO	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 11; R pars-orbitalis / n/a
+RO9	SEEG	n/a	n/a	n/a	128.0	n/a	RO	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 12; R lateral-orbitofrontal / posterior
+RO10	SEEG	n/a	n/a	n/a	128.0	n/a	RO	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 13; R lateral-orbitofrontal / posterior
+RO11	SEEG	n/a	n/a	n/a	128.0	n/a	RO	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 14; R pars-orbitalis / n/a
+RO12	SEEG	n/a	n/a	n/a	128.0	n/a	RO	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 15; R pars-triangularis / anterior
+RV3	SEEG	n/a	n/a	n/a	128.0	n/a	RV	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 16; R temporal-pole / n/a
+RV4	SEEG	n/a	n/a	n/a	128.0	n/a	RV	bad	epileptic spikes (release _pre_cut file)	release TMP-sub16_pre_cut row 17; R temporal-pole / n/a
+ENV	MISC	n/a	n/a	n/a	128.0	n/a	n/a	good	n/a	speech envelope of the 8 concatenated trials (release ENV_low-fullwave.mat, log scale), same for every subject

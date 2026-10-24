@@ -1,0 +1,19 @@
+{
+  "TaskName": "speech",
+  "TaskDescription": "Passive listening to natural speech (8 trials, concatenated); speech-envelope tracking study (OSF jaq8e; Cortex 2025, doi:10.1016/j.cortex.2025.02.015).",
+  "SamplingFrequency": 128.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "AuthorsPreprocessing": {
+      "Description": "preprocessed by the authors (release folder 'PreprocessedSEEG'; resampled to 128 Hz, the rate of the released speech envelope with the same number of samples)"
+    }
+  },
+  "iEEGReference": "n/a (not stated in the release files)",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "stereotactic depth electrodes",
+  "SEEGChannelCount": 174,
+  "ECOGChannelCount": 0,
+  "MiscChannelCount": 1,
+  "RecordingType": "discontinuous",
+  "RecordingDuration": 4770.0
+}

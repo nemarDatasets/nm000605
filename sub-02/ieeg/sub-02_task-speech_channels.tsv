@@ -1,0 +1,178 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+C1	SEEG	n/a	n/a	n/a	128.0	n/a	C	good	n/a	release TMP-sub2_pre row 1; L cuneus / anterior
+C2	SEEG	n/a	n/a	n/a	128.0	n/a	C	good	n/a	release TMP-sub2_pre row 2; L cuneus / anterior
+C3	SEEG	n/a	n/a	n/a	128.0	n/a	C	good	n/a	release TMP-sub2_pre row 3; L cuneus / anterior
+C4	SEEG	n/a	n/a	n/a	128.0	n/a	C	good	n/a	release TMP-sub2_pre row 4; L superior-occipital / superior
+C5	SEEG	n/a	n/a	n/a	128.0	n/a	C	good	n/a	release TMP-sub2_pre row 5; L superior-occipital / superior
+C6	SEEG	n/a	n/a	n/a	128.0	n/a	C	good	n/a	release TMP-sub2_pre row 6; L superior-occipital / superior
+C7	SEEG	n/a	n/a	n/a	128.0	n/a	C	good	n/a	release TMP-sub2_pre row 7; L superior-occipital / superior
+C8	SEEG	n/a	n/a	n/a	128.0	n/a	C	good	n/a	release TMP-sub2_pre row 8; L superior-occipital / superior
+C9	SEEG	n/a	n/a	n/a	128.0	n/a	C	good	n/a	release TMP-sub2_pre row 9; L superior-occipital / superior
+C10	SEEG	n/a	n/a	n/a	128.0	n/a	C	good	n/a	release TMP-sub2_pre row 10; L superior-occipital / superior
+H2	SEEG	n/a	n/a	n/a	128.0	n/a	H	good	n/a	release TMP-sub2_pre row 11; L fusiform / posterior
+H3	SEEG	n/a	n/a	n/a	128.0	n/a	H	good	n/a	release TMP-sub2_pre row 12; L fusiform / posterior
+H5	SEEG	n/a	n/a	n/a	128.0	n/a	H	good	n/a	release TMP-sub2_pre row 13; L middle-temporal / dorsoposterior
+H6	SEEG	n/a	n/a	n/a	128.0	n/a	H	good	n/a	release TMP-sub2_pre row 14; L middle-temporal / dorsoposterior
+H7	SEEG	n/a	n/a	n/a	128.0	n/a	H	good	n/a	release TMP-sub2_pre row 15; L middle-temporal / dorsoposterior
+H8	SEEG	n/a	n/a	n/a	128.0	n/a	H	good	n/a	release TMP-sub2_pre row 16; L middle-temporal / dorsoposterior
+H9	SEEG	n/a	n/a	n/a	128.0	n/a	H	good	n/a	release TMP-sub2_pre row 17; L middle-temporal / middle
+H10	SEEG	n/a	n/a	n/a	128.0	n/a	H	good	n/a	release TMP-sub2_pre row 18; L middle-temporal / middle
+H11	SEEG	n/a	n/a	n/a	128.0	n/a	H	good	n/a	release TMP-sub2_pre row 19; L middle-temporal / middle
+H12	SEEG	n/a	n/a	n/a	128.0	n/a	H	good	n/a	release TMP-sub2_pre row 20; L middle-temporal / middle
+M1	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 21; L cingulate / posterior
+M2	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 22; L precuneus / superior
+M3	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 23; L precuneus / superior
+M4	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 24; L precuneus / superior
+M5	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 25; L precuneus / superior
+M6	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 26; L superior-parietal / anterior
+M7	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 27; L superior-parietal / anterior
+M8	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 28; L superior-parietal / anterior
+M9	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 29; L superior-parietal / anterior
+M10	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 30; L superior-parietal / anterior
+M11	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 31; L supramarginal / posterior
+M12	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 32; L supramarginal / posterior
+M13	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 33; L supramarginal / posterior
+M14	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 34; L supramarginal / posterior
+M15	SEEG	n/a	n/a	n/a	128.0	n/a	M	good	n/a	release TMP-sub2_pre row 35; L supramarginal / posterior
+N13	SEEG	n/a	n/a	n/a	128.0	n/a	N	good	n/a	release TMP-sub2_pre row 36; L angular / anterior
+N14	SEEG	n/a	n/a	n/a	128.0	n/a	N	good	n/a	release TMP-sub2_pre row 37; L angular / anterior
+O1	SEEG	n/a	n/a	n/a	128.0	n/a	O	good	n/a	release TMP-sub2_pre row 38; L supramarginal / anterior
+O2	SEEG	n/a	n/a	n/a	128.0	n/a	O	good	n/a	release TMP-sub2_pre row 39; L supramarginal / anterior
+O3	SEEG	n/a	n/a	n/a	128.0	n/a	O	good	n/a	release TMP-sub2_pre row 40; L supramarginal / anterior
+O4	SEEG	n/a	n/a	n/a	128.0	n/a	O	good	n/a	release TMP-sub2_pre row 41; L supramarginal / anterior
+O5	SEEG	n/a	n/a	n/a	128.0	n/a	O	good	n/a	release TMP-sub2_pre row 42; L supramarginal / anterior
+O6	SEEG	n/a	n/a	n/a	128.0	n/a	O	good	n/a	release TMP-sub2_pre row 43; L supramarginal / anterior
+O7	SEEG	n/a	n/a	n/a	128.0	n/a	O	good	n/a	release TMP-sub2_pre row 44; L supramarginal / anterior
+O8	SEEG	n/a	n/a	n/a	128.0	n/a	O	good	n/a	release TMP-sub2_pre row 45; L supramarginal / anterior
+O9	SEEG	n/a	n/a	n/a	128.0	n/a	O	good	n/a	release TMP-sub2_pre row 46; L supramarginal / anterior
+O10	SEEG	n/a	n/a	n/a	128.0	n/a	O	good	n/a	release TMP-sub2_pre row 47; L supramarginal / anterior
+R1	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 48; L superior-parietal / anterior
+R2	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 49; L superior-parietal / anterior
+R3	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 50; L superior-parietal / anterior
+R4	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 51; L superior-parietal / anterior
+R5	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 52; L superior-parietal / anterior
+R6	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 53; L superior-parietal / anterior
+R7	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 54; L superior-parietal / anterior
+R8	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 55; L superior-parietal / anterior
+R9	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 56; L superior-parietal / anterior
+R10	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 57; L superior-parietal / anterior
+R11	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 58; L superior-parietal / anterior
+R12	SEEG	n/a	n/a	n/a	128.0	n/a	R	good	n/a	release TMP-sub2_pre row 59; L superior-parietal / anterior
+Rs1	SEEG	n/a	n/a	n/a	128.0	n/a	Rs	good	n/a	release TMP-sub2_pre row 60; L superior-parietal / anterior
+Rs2	SEEG	n/a	n/a	n/a	128.0	n/a	Rs	good	n/a	release TMP-sub2_pre row 61; L superior-parietal / anterior
+Rs3	SEEG	n/a	n/a	n/a	128.0	n/a	Rs	good	n/a	release TMP-sub2_pre row 62; L supramarginal / posterior
+Rs4	SEEG	n/a	n/a	n/a	128.0	n/a	Rs	good	n/a	release TMP-sub2_pre row 63; L supramarginal / posterior
+Rs5	SEEG	n/a	n/a	n/a	128.0	n/a	Rs	good	n/a	release TMP-sub2_pre row 64; L supramarginal / posterior
+Rs6	SEEG	n/a	n/a	n/a	128.0	n/a	Rs	good	n/a	release TMP-sub2_pre row 65; L supramarginal / posterior
+Rs7	SEEG	n/a	n/a	n/a	128.0	n/a	Rs	good	n/a	release TMP-sub2_pre row 66; L supramarginal / posterior
+Rs8	SEEG	n/a	n/a	n/a	128.0	n/a	Rs	good	n/a	release TMP-sub2_pre row 67; L supramarginal / posterior
+Rs9	SEEG	n/a	n/a	n/a	128.0	n/a	Rs	good	n/a	release TMP-sub2_pre row 68; L supramarginal / posterior
+Rs10	SEEG	n/a	n/a	n/a	128.0	n/a	Rs	good	n/a	release TMP-sub2_pre row 69; L supramarginal / posterior
+Rr3	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	good	n/a	release TMP-sub2_pre row 70; R precuneus / superior
+Rr4	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	good	n/a	release TMP-sub2_pre row 71; R precuneus / superior
+Rr6	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	good	n/a	release TMP-sub2_pre row 72; R superior-parietal / anterior
+Rr7	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	good	n/a	release TMP-sub2_pre row 73; R superior-parietal / anterior
+Rr8	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	good	n/a	release TMP-sub2_pre row 74; R superior-parietal / anterior
+Rr9	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	good	n/a	release TMP-sub2_pre row 75; R superior-parietal / anterior
+Rr10	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	good	n/a	release TMP-sub2_pre row 76; R superior-parietal / anterior
+Rr11	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	good	n/a	release TMP-sub2_pre row 77; R superior-parietal / anterior
+Rr12	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	good	n/a	release TMP-sub2_pre row 78; R superior-parietal / anterior
+S1	SEEG	n/a	n/a	n/a	128.0	n/a	S	good	n/a	release TMP-sub2_pre row 79; L paracentral-lobule / n/a
+S2	SEEG	n/a	n/a	n/a	128.0	n/a	S	good	n/a	release TMP-sub2_pre row 80; L paracentral-lobule / n/a
+S3	SEEG	n/a	n/a	n/a	128.0	n/a	S	good	n/a	release TMP-sub2_pre row 81; L precentral / superior
+S4	SEEG	n/a	n/a	n/a	128.0	n/a	S	good	n/a	release TMP-sub2_pre row 82; L precentral / superior
+S5	SEEG	n/a	n/a	n/a	128.0	n/a	S	good	n/a	release TMP-sub2_pre row 83; L precentral / superior
+S6	SEEG	n/a	n/a	n/a	128.0	n/a	S	good	n/a	release TMP-sub2_pre row 84; L precentral / superior
+S7	SEEG	n/a	n/a	n/a	128.0	n/a	S	good	n/a	release TMP-sub2_pre row 85; L precentral / superior
+S8	SEEG	n/a	n/a	n/a	128.0	n/a	S	good	n/a	release TMP-sub2_pre row 86; L precentral / superior
+S9	SEEG	n/a	n/a	n/a	128.0	n/a	S	good	n/a	release TMP-sub2_pre row 87; L precentral / superior
+S10	SEEG	n/a	n/a	n/a	128.0	n/a	S	good	n/a	release TMP-sub2_pre row 88; L precentral / superior
+T1	SEEG	n/a	n/a	n/a	128.0	n/a	T	good	n/a	release TMP-sub2_pre row 89; L insula / posterior
+T2	SEEG	n/a	n/a	n/a	128.0	n/a	T	good	n/a	release TMP-sub2_pre row 90; L superior-temporal / anterior
+T3	SEEG	n/a	n/a	n/a	128.0	n/a	T	good	n/a	release TMP-sub2_pre row 91; L superior-temporal / anterior
+T4	SEEG	n/a	n/a	n/a	128.0	n/a	T	good	n/a	release TMP-sub2_pre row 92; L superior-temporal / anterior
+T5	SEEG	n/a	n/a	n/a	128.0	n/a	T	good	n/a	release TMP-sub2_pre row 93; L superior-temporal / middle
+T6	SEEG	n/a	n/a	n/a	128.0	n/a	T	good	n/a	release TMP-sub2_pre row 94; L superior-temporal / middle
+T7	SEEG	n/a	n/a	n/a	128.0	n/a	T	good	n/a	release TMP-sub2_pre row 95; L superior-temporal / middle
+T9	SEEG	n/a	n/a	n/a	128.0	n/a	T	good	n/a	release TMP-sub2_pre row 96; L superior-temporal / middle
+T10	SEEG	n/a	n/a	n/a	128.0	n/a	T	good	n/a	release TMP-sub2_pre row 97; L superior-temporal / middle
+T11	SEEG	n/a	n/a	n/a	128.0	n/a	T	good	n/a	release TMP-sub2_pre row 98; L superior-temporal / middle
+U4	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 99; L cingulate / middle
+U7	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 100; L precentral / superior
+U8	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 101; L precentral / superior
+U9	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 102; L postcentral / superior
+U10	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 103; L postcentral / superior
+U11	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 104; L postcentral / superior
+U12	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 105; L postcentral / superior
+U13	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 106; L postcentral / superior
+U14	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 107; L postcentral / superior
+U15	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 108; L postcentral / superior
+U16	SEEG	n/a	n/a	n/a	128.0	n/a	U	good	n/a	release TMP-sub2_pre row 109; L postcentral / superior
+W6	SEEG	n/a	n/a	n/a	128.0	n/a	W	good	n/a	release TMP-sub2_pre row 110; L precuneus / inferior
+W7	SEEG	n/a	n/a	n/a	128.0	n/a	W	good	n/a	release TMP-sub2_pre row 111; L cuneus / anterior
+W8	SEEG	n/a	n/a	n/a	128.0	n/a	W	good	n/a	release TMP-sub2_pre row 112; L middle-temporal / dorsoposterior
+X1	SEEG	n/a	n/a	n/a	128.0	n/a	X	good	n/a	release TMP-sub2_pre row 113; L superior-parietal / anterior
+X2	SEEG	n/a	n/a	n/a	128.0	n/a	X	good	n/a	release TMP-sub2_pre row 114; L superior-parietal / anterior
+X3	SEEG	n/a	n/a	n/a	128.0	n/a	X	good	n/a	release TMP-sub2_pre row 115; L superior-parietal / anterior
+X4	SEEG	n/a	n/a	n/a	128.0	n/a	X	good	n/a	release TMP-sub2_pre row 116; L postcentral / superior
+X5	SEEG	n/a	n/a	n/a	128.0	n/a	X	good	n/a	release TMP-sub2_pre row 117; L postcentral / superior
+X6	SEEG	n/a	n/a	n/a	128.0	n/a	X	good	n/a	release TMP-sub2_pre row 118; L postcentral / superior
+X7	SEEG	n/a	n/a	n/a	128.0	n/a	X	good	n/a	release TMP-sub2_pre row 119; L postcentral / superior
+X8	SEEG	n/a	n/a	n/a	128.0	n/a	X	good	n/a	release TMP-sub2_pre row 120; L postcentral / superior
+X9	SEEG	n/a	n/a	n/a	128.0	n/a	X	good	n/a	release TMP-sub2_pre row 121; L postcentral / superior
+X10	SEEG	n/a	n/a	n/a	128.0	n/a	X	good	n/a	release TMP-sub2_pre row 122; L postcentral / superior
+Y11	SEEG	n/a	n/a	n/a	128.0	n/a	Y	good	n/a	release TMP-sub2_pre row 123; L superior-parietal / posterior
+Y12	SEEG	n/a	n/a	n/a	128.0	n/a	Y	good	n/a	release TMP-sub2_pre row 124; L superior-parietal / posterior
+Z1	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 125; L insula / anterior
+Z2	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 126; L pars-opercularis / inferior
+Z3	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 127; L pars-opercularis / inferior
+Z4	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 128; L pars-opercularis / inferior
+Z5	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 129; L pars-opercularis / inferior
+Z6	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 130; L pars-opercularis / superior
+Z7	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 131; L pars-opercularis / superior
+Z8	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 132; L pars-opercularis / superior
+Z9	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 133; L pars-triangularis / posterior
+Z10	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 134; L pars-triangularis / posterior
+Z11	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 135; L pars-triangularis / posterior
+Z12	SEEG	n/a	n/a	n/a	128.0	n/a	Z	good	n/a	release TMP-sub2_pre row 136; L pars-triangularis / posterior
+N1	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 1; L precuneus / inferior
+N2	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 2; L precuneus / inferior
+N3	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 3; L precuneus / inferior
+N4	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 4; L superior-parietal / posterior
+N5	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 5; L superior-parietal / posterior
+N6	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 6; L angular / middle
+N7	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 7; L angular / middle
+N8	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 8; L angular / anterior
+N9	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 9; L angular / anterior
+N10	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 10; L angular / anterior
+N11	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 11; L angular / anterior
+N12	SEEG	n/a	n/a	n/a	128.0	n/a	N	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 12; L angular / anterior
+Rr1	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 13; R cingulate / posterior
+Rr2	SEEG	n/a	n/a	n/a	128.0	n/a	Rr	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 14; R cingulate / posterior
+U1	SEEG	n/a	n/a	n/a	128.0	n/a	U	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 15; L cingulate / posterior
+U2	SEEG	n/a	n/a	n/a	128.0	n/a	U	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 16; L cingulate / middle
+U3	SEEG	n/a	n/a	n/a	128.0	n/a	U	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 17; L cingulate / middle
+W1	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 18; L cingulate / posterior
+W2	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 19; L cingulate / posterior
+W3	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 20; L precuneus / inferior
+W4	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 21; L precuneus / inferior
+W5	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 22; L precuneus / inferior
+W9	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 23; L angular / anterior
+W10	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 24; L angular / anterior
+W11	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 25; L angular / anterior
+W12	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 26; L angular / anterior
+W13	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 27; L angular / anterior
+W14	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 28; L angular / anterior
+W15	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 29; L angular / anterior
+W16	SEEG	n/a	n/a	n/a	128.0	n/a	W	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 30; L angular / anterior
+Y1	SEEG	n/a	n/a	n/a	128.0	n/a	Y	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 31; L precuneus / inferior
+Y2	SEEG	n/a	n/a	n/a	128.0	n/a	Y	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 32; L precuneus / inferior
+Y3	SEEG	n/a	n/a	n/a	128.0	n/a	Y	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 33; L precuneus / inferior
+Y4	SEEG	n/a	n/a	n/a	128.0	n/a	Y	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 34; L precuneus / inferior
+Y5	SEEG	n/a	n/a	n/a	128.0	n/a	Y	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 35; L precuneus / superior
+Y6	SEEG	n/a	n/a	n/a	128.0	n/a	Y	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 36; L precuneus / superior
+Y7	SEEG	n/a	n/a	n/a	128.0	n/a	Y	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 37; L superior-parietal / posterior
+Y8	SEEG	n/a	n/a	n/a	128.0	n/a	Y	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 38; L superior-parietal / posterior
+Y9	SEEG	n/a	n/a	n/a	128.0	n/a	Y	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 39; L superior-parietal / posterior
+Y10	SEEG	n/a	n/a	n/a	128.0	n/a	Y	bad	epileptic spikes (release _pre_cut file)	release TMP-sub2_pre_cut row 40; L superior-parietal / posterior
+ENV	MISC	n/a	n/a	n/a	128.0	n/a	n/a	good	n/a	speech envelope of the 8 concatenated trials (release ENV_low-fullwave.mat, log scale), same for every subject

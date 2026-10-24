@@ -1,0 +1,180 @@
+Head_name	Contact_name	svreg_csv_rank	svreg	L/R	brain	brain2	mni	state_comment	Deskian-Killiany
+A-01_A1	A1	1	parahippocampal gyrus L	L	parahippocampal	n/a	[-20.784,-11.511,-20.337]	n/a	Hippocampus L
+A-02_A2	A2	2	parahippocampal gyrus L	L	parahippocampal	n/a	[-23.618,-9.991,-21.179]	n/a	Hippocampus L
+A-03_A3	A3	3	parahippocampal gyrus L	L	parahippocampal	n/a	[-26.418,-8.420,-22.107]	n/a	Amygdala L
+A-04_A4	A4	4	parahippocampal gyrus L	L	parahippocampal	n/a	[-29.220,-6.837,-23.073]	n/a	Amygdala L
+A-05_A5	A5	5	parahippocampal gyrus L	L	parahippocampal	n/a	[-32.096,-5.275,-24.064]	n/a	White L
+A-06_A6	A6	6	parahippocampal gyrus L	L	parahippocampal	n/a	[-34.907,-3.766,-25.078]	n/a	White L
+A-07_A7	A7	7	n/a	n/a	n/a	n/a	n/a	n/a	White L
+A-08_A8	A8	8	n/a	n/a	n/a	n/a	n/a	n/a	White L
+A-09_A9	A9	9	temporal pole L	L	temporal-pole	n/a	[-43.223,1.047,-28.094]	n/a	White L
+A-10_A10	A10	10	temporal pole L	L	temporal-pole	n/a	[-46.041,2.700,-29.186]	n/a	Middle temporal L
+A-11_A11	A11	11	temporal pole L	L	temporal-pole	n/a	[-48.804,4.355,-30.270]	n/a	Middle temporal L
+A-12_A12	A12	12	temporal pole L	L	temporal-pole	n/a	[-51.536,6.087,-31.328]	n/a	Middle temporal L
+C-01_C1	C1	111	insula - posterior L	L	insula	posterior	[-36.115,-6.431,3.339]	n/a	Insula L
+C-02_C2	C2	112	insula - posterior L	L	insula	posterior	[-38.762,-5.359,5.602]	n/a	Insula L
+C-03_C3	C3	113	precentral gyrus - inferior L	L	precentral	inferior	[-41.354,-4.253,7.962]	n/a	Insula L
+C-04_C4	C4	114	precentral gyrus - inferior L	L	precentral	inferior	[-43.894,-3.154,10.358]	n/a	Precentral L
+C-05_C5	C5	115	precentral gyrus - inferior L	L	precentral	inferior	[-46.502,-2.082,12.803]	n/a	White L
+C-06_C6	C6	116	precentral gyrus - inferior L	L	precentral	inferior	[-49.070,-1.061,15.049]	n/a	White L
+C-07_C7	C7	117	precentral gyrus - inferior L	L	precentral	inferior	[-51.604,-0.063,17.230]	n/a	Precentral L
+C-08_C8	C8	118	precentral gyrus - inferior L	L	precentral	inferior	[-54.153,0.826,19.418]	n/a	Precentral L
+C-09_C9	C9	119	precentral gyrus - inferior L	L	precentral	inferior	[-56.828,1.456,21.641]	n/a	White L
+C-10_C10	C10	120	precentral gyrus - inferior L	L	precentral	inferior	[-59.618,1.853,23.881]	n/a	Precentral L
+F-01_F1	F1	57	lingual gyrus - anterior L	L	lingual	anterior	[-22.340,-47.125,-16.181]	n/a	Fusiform L
+F-02_F2	F2	58	fusiform gyrus - posterior L	L	fusiform	posterior	[-25.695,-47.305,-15.250]	n/a	Fusiform L
+F-03_F3	F3	59	fusiform gyrus - posterior L	L	fusiform	posterior	[-29.026,-47.469,-14.337]	n/a	White L
+F-04_F4	F4	60	fusiform gyrus - posterior L	L	fusiform	posterior	[-32.324,-47.650,-13.548]	n/a	White L
+F-05_F5	F5	61	fusiform gyrus - posterior L	L	fusiform	posterior	[-35.690,-47.917,-12.986]	n/a	White L
+F-06_F6	F6	62	fusiform gyrus - posterior L	L	fusiform	posterior	[-39.109,-48.247,-12.614]	n/a	Fusiform L
+F-07_F7	F7	63	inferior temporal gyrus - posterior L	L	inferior-temporal	posterior	[-42.449,-48.555,-12.134]	n/a	White L
+F-08_F8	F8	64	middle temporal gyrus - middle L	L	middle-temporal	middle	[-45.777,-48.901,-11.643]	n/a	Inferior temporal L
+F-09_F9	F9	65	middle temporal gyrus - middle L	L	middle-temporal	middle	[-49.130,-49.237,-11.093]	n/a	Inferior temporal L
+F-10_F10	F10	66	middle temporal gyrus - middle L	L	middle-temporal	middle	[-52.449,-49.466,-10.437]	n/a	Inferior temporal L
+F-11_F11	F11	67	middle temporal gyrus - middle L	L	middle-temporal	middle	[-55.662,-49.623,-9.745]	n/a	Middle temporal L
+F-12_F12	F12	68	middle temporal gyrus - middle L	L	middle-temporal	middle	[-58.828,-49.762,-9.067]	n/a	White L
+F-13_F13	F13	69	middle temporal gyrus - middle L	L	middle-temporal	middle	[-62.030,-49.902,-8.427]	n/a	Middle temporal L
+F-14_F14	F14	70	middle temporal gyrus - middle L	L	middle-temporal	middle	[-65.303,-50.043,-7.802]	n/a	Middle temporal L
+G-01_G1	G1	131	precuneus - inferior L	L	precuneus	inferior	[-9.980,-54.938,6.561]	n/a	Isthmus cingulate L
+G-02_G2	G2	132	precuneus - inferior L	L	precuneus	inferior	[-13.197,-55.345,6.964]	n/a	Isthmus cingulate L
+G-03_G3	G3	133	precuneus - inferior L	L	precuneus	inferior	[-16.408,-55.736,7.488]	n/a	Precuneus L
+G-04_G4	G4	134	precuneus - inferior L	L	precuneus	inferior	[-19.653,-56.129,8.241]	n/a	Precuneus L
+G-05_G5	G5	135	cuneus - anterior L	L	cuneus	anterior	[-22.947,-56.519,9.021]	n/a	White L
+G-06_G6	G6	136	cuneus - anterior L	L	cuneus	anterior	[-26.349,-56.840,9.660]	n/a	White L
+G-07_G7	G7	137	n/a	n/a	n/a	n/a	n/a	n/a	White L
+G-08_G8	G8	138	n/a	n/a	n/a	n/a	n/a	n/a	White L
+G-09_G9	G9	139	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-36.360,-57.257,10.631]	n/a	White L
+G-10_G10	G10	140	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-39.562,-57.490,10.872]	n/a	White L
+G-11_G11	G11	141	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-42.715,-57.705,11.126]	n/a	White L
+G-12_G12	G12	142	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-45.881,-57.928,11.487]	n/a	White L
+G-13_G13	G13	143	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-49.055,-58.201,11.900]	n/a	Inferior parietal L
+G-14_G14	G14	144	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-52.236,-58.579,12.311]	n/a	Inferior parietal L
+G-15_G15	G15	145	superior temporal gyrus - posterior L	L	superior-temporal	posterior	[-55.432,-59.065,12.663]	n/a	Middle temporal L
+H-01_H1	H1	13	parahippocampal gyrus L	L	parahippocampal	n/a	[-26.160,-23.591,-15.142]	n/a	Hippocampus L
+H-02_H2	H2	14	parahippocampal gyrus L	L	parahippocampal	n/a	[-29.489,-23.346,-14.890]	n/a	Hippocampus L
+H-03_H3	H3	15	fusiform gyrus - anterior L	L	fusiform	anterior	[-32.831,-23.072,-14.592]	n/a	Hippocampus L
+H-04_H4	H4	16	fusiform gyrus - anterior L	L	fusiform	anterior	[-36.186,-22.788,-14.294]	n/a	White L
+H-05_H5	H5	17	parahippocampal gyrus L	L	parahippocampal	n/a	[-39.461,-22.449,-13.848]	n/a	White L
+H-06_H6	H6	18	parahippocampal gyrus L	L	parahippocampal	n/a	[-42.739,-22.090,-13.372]	n/a	White L
+H-07_H7	H7	19	middle temporal gyrus - anterior L	L	middle-temporal	anterior	[-46.033,-21.812,-13.065]	n/a	White L
+H-08_H8	H8	20	middle temporal gyrus - anterior L	L	middle-temporal	anterior	[-49.407,-21.560,-12.842]	n/a	White L
+H-09_H9	H9	21	middle temporal gyrus - anterior L	L	middle-temporal	anterior	[-52.770,-21.331,-12.701]	n/a	Middle temporal L
+H-10_H10	H10	22	middle temporal gyrus - anterior L	L	middle-temporal	anterior	[-56.068,-21.037,-12.408]	n/a	Middle temporal L
+H-11_H11	H11	23	middle temporal gyrus - anterior L	L	middle-temporal	anterior	[-59.300,-20.726,-12.096]	n/a	Middle temporal L
+H-12_H12	H12	24	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-62.481,-20.434,-11.836]	n/a	Middle temporal L
+H-13_H13	H13	25	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-65.640,-20.156,-11.564]	n/a	Middle temporal L
+H-14_H14	H14	26	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-68.861,-19.860,-11.207]	n/a	Middle temporal L
+I-01_I1	I1	103	insula - anterior L	L	insula	anterior	[-31.386,11.147,2.389]	n/a	White L
+I-02_I2	I2	104	insula - anterior L	L	insula	anterior	[-34.188,12.616,3.987]	n/a	Insula L
+I-03_I3	I3	105	insula - anterior L	L	insula	anterior	[-36.989,14.127,5.563]	n/a	Pars triangularis L
+I-04_I4	I4	106	pars opercularis - inferior L	L	pars-opercularis	inferior	[-39.827,15.661,7.151]	n/a	Pars opercularis L
+I-05_I5	I5	107	pars opercularis - superior L	L	pars-opercularis	superior	[-42.744,17.174,8.841]	n/a	Pars opercularis L
+I-06_I6	I6	108	pars opercularis - superior L	L	pars-opercularis	superior	[-45.653,18.635,10.698]	n/a	Pars opercularis L
+I-07_I7	I7	109	pars opercularis - superior L	L	pars-opercularis	superior	[-48.473,20.066,12.645]	n/a	Pars opercularis L
+I-08_I8	I8	110	pars opercularis - superior L	L	pars-opercularis	superior	[-51.260,21.422,14.593]	n/a	Pars opercularis L
+J-01_J1	J1	27	parahippocampal gyrus L	L	parahippocampal	n/a	[-30.431,-36.636,-7.839]	n/a	Hippocampus L
+J-02_J2	J2	28	parahippocampal gyrus L	L	parahippocampal	n/a	[-33.702,-36.608,-7.369]	n/a	Parahippocampal L
+J-03_J3	J3	29	fusiform gyrus - posterior L	L	fusiform	posterior	[-37.048,-36.554,-6.820]	n/a	White L
+J-04_J4	J4	30	fusiform gyrus - posterior L	L	fusiform	posterior	[-40.298,-36.462,-6.308]	n/a	White L
+J-05_J5	J5	31	n/a	n/a	n/a	n/a	n/a	n/a	White L
+J-06_J6	J6	32	n/a	n/a	n/a	n/a	n/a	n/a	White L
+J-07_J7	J7	33	n/a	n/a	n/a	n/a	n/a	n/a	White L
+J-08_J8	J8	34	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-53.187,-36.557,-5.587]	n/a	White L
+J-09_J9	J9	35	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-56.537,-36.509,-5.262]	n/a	White L
+J-10_J10	J10	36	middle temporal gyrus - middle L	L	middle-temporal	middle	[-59.882,-36.384,-4.746]	n/a	White L
+J-11_J11	J11	37	middle temporal gyrus - middle L	L	middle-temporal	middle	[-63.220,-36.246,-4.213]	n/a	Middle temporal L
+J-12_J12	J12	38	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-66.545,-36.087,-3.697]	n/a	Middle temporal L
+L-01_L1	L1	71	lingual gyrus - anterior L	L	lingual	anterior	[-12.769,-55.132,-7.257]	n/a	Lingual L
+L-02_L2	L2	72	lingual gyrus - anterior L	L	lingual	anterior	[-15.598,-56.644,-5.347]	n/a	Lingual L
+L-03_L3	L3	73	lingual gyrus - anterior L	L	lingual	anterior	[-18.391,-58.115,-3.462]	n/a	Lingual L
+L-04_L4	L4	74	lingual gyrus - anterior L	L	lingual	anterior	[-21.189,-59.557,-1.497]	n/a	White L
+L-05_L5	L5	75	fusiform gyrus - posterior L	L	fusiform	posterior	[-23.971,-60.964,0.409]	n/a	White L
+L-06_L6	L6	76	fusiform gyrus - posterior L	L	fusiform	posterior	[-26.791,-62.357,2.281]	n/a	White L
+L-07_L7	L7	77	n/a	n/a	n/a	n/a	n/a	n/a	White L
+L-08_L8	L8	78	n/a	n/a	n/a	n/a	n/a	n/a	White L
+L-09_L9	L9	79	n/a	n/a	n/a	n/a	n/a	n/a	White L
+L-10_L10	L10	80	middle occipital gyrus - ventroanterior L	L	middle-occipital	ventroanterior	[-37.627,-67.541,9.633]	n/a	White L
+L-11_L11	L11	81	middle occipital gyrus - ventroanterior L	L	middle-occipital	ventroanterior	[-40.393,-68.818,11.398]	n/a	White L
+L-12_L12	L12	82	middle occipital gyrus - dorsoanterior L	L	middle-occipital	dorsoanterior	[-43.196,-70.091,13.199]	n/a	White L
+L-13_L13	L13	83	middle occipital gyrus - dorsoanterior L	L	middle-occipital	dorsoanterior	[-45.987,-71.379,15.010]	n/a	Inferior parietal L
+L-14_L14	L14	84	middle occipital gyrus - dorsoanterior L	L	middle-occipital	dorsoanterior	[-48.800,-72.687,16.826]	n/a	Inferior parietal L
+L-15_L15	L15	85	middle occipital gyrus - dorsoanterior L	L	middle-occipital	dorsoanterior	[-51.687,-74.038,18.687]	n/a	Inferior parietal L
+L-16_L16	L16	86	middle occipital gyrus - dorsoanterior L	L	middle-occipital	dorsoanterior	[-54.621,-75.441,20.595]	n/a	Inferior parietal L
+O-01_O1	O1	87	gyrus rectus L	L	rectus	n/a	[-6.779,17.529,-20.397]	n/a	Medial orbitofrontal L
+O-02_O2	O2	88	gyrus rectus L	L	rectus	n/a	[-9.679,18.996,-19.123]	n/a	Medial orbitofrontal L
+O-03_O3	O3	89	gyrus rectus L	L	rectus	n/a	[-12.590,20.458,-17.779]	n/a	Medial orbitofrontal L
+O-04_O4	O4	90	middle orbitofrontal gyrus L	L	middle-orbitofrontal	n/a	[-15.531,21.950,-16.300]	n/a	Lateral orbitofrontal L
+O-05_O5	O5	91	middle orbitofrontal gyrus L	L	middle-orbitofrontal	n/a	[-18.612,23.529,-14.640]	n/a	White L
+O-06_O6	O6	92	posterior orbitofrontal gyrus L	L	posterior-orbitofrontal	n/a	[-21.781,25.173,-13.246]	n/a	White L
+O-07_O7	O7	93	posterior orbitofrontal gyrus L	L	posterior-orbitofrontal	n/a	[-24.935,26.768,-11.875]	n/a	White L
+O-08_O8	O8	94	lateral orbitofrontal gyrus - posterior L	L	lateral-orbitofrontal	posterior	[-28.061,28.375,-10.617]	n/a	Lateral orbitofrontal L
+O-09_O9	O9	95	lateral orbitofrontal gyrus - posterior L	L	lateral-orbitofrontal	posterior	[-31.177,29.808,-9.289]	n/a	White L
+O-10_O10	O10	96	lateral orbitofrontal gyrus - posterior L	L	lateral-orbitofrontal	posterior	[-34.276,30.914,-7.695]	n/a	White L
+O-11_O11	O11	97	lateral orbitofrontal gyrus - posterior L	L	lateral-orbitofrontal	posterior	[-37.324,31.978,-6.084]	n/a	Lateral orbitofrontal L
+O-12_O12	O12	98	pars orbitalis L	L	pars-orbitalis	n/a	[-40.310,33.212,-4.560]	n/a	Pars triangularis L
+O-13_O13	O13	99	pars orbitalis L	L	pars-orbitalis	n/a	[-43.256,34.589,-3.079]	n/a	Pars triangularis L
+O-14_O14	O14	100	pars orbitalis L	L	pars-orbitalis	n/a	[-46.194,35.919,-1.550]	n/a	Pars triangularis L
+O-15_O15	O15	101	pars triangularis - anterior L	L	pars-triangularis	anterior	[-49.131,37.149,0.007]	n/a	Pars triangularis L
+O-16_O16	O16	102	pars triangularis - anterior L	L	pars-triangularis	anterior	[-52.027,38.365,1.569]	n/a	Pars triangularis L
+P-01_P1	P1	146	insula - posterior L	L	insula	posterior	[-29.647,-23.078,16.115]	n/a	White L
+P-02_P2	P2	147	supramarginal gyrus - anterior L	L	supramarginal	anterior	[-32.504,-23.980,18.038]	n/a	Insula L
+P-03_P3	P3	148	supramarginal gyrus - anterior L	L	supramarginal	anterior	[-35.255,-24.975,19.986]	n/a	Insula L
+P-04_P4	P4	149	supramarginal gyrus - anterior L	L	supramarginal	anterior	[-37.949,-26.064,21.863]	n/a	White L
+P-05_P5	P5	150	supramarginal gyrus - anterior L	L	supramarginal	anterior	[-40.617,-27.219,23.639]	n/a	Supramarginal L
+P-06_P6	P6	151	supramarginal gyrus - anterior L	L	supramarginal	anterior	[-43.263,-28.379,25.580]	n/a	White L
+P-07_P7	P7	152	n/a	n/a	n/a	n/a	n/a	n/a	White L
+P-08_P8	P8	153	supramarginal gyrus - anterior L	L	supramarginal	anterior	[-48.642,-30.978,29.404]	n/a	White L
+P-09_P9	P9	154	supramarginal gyrus - anterior L	L	supramarginal	anterior	[-51.388,-32.439,31.163]	n/a	Supramarginal L
+P-10_P10	P10	155	supramarginal gyrus - anterior L	L	supramarginal	anterior	[-54.107,-33.925,32.867]	n/a	Supramarginal L
+P-11_P11	P11	156	supramarginal gyrus - anterior L	L	supramarginal	anterior	[-56.788,-35.410,34.510]	n/a	Supramarginal L
+P-12_P12	P12	157	supramarginal gyrus - anterior L	L	supramarginal	anterior	[-59.436,-36.872,36.125]	n/a	Supramarginal L
+RH-01_RH1	RH1	170	parahippocampal gyrus R	R	parahippocampal	n/a	[28.743,-14.765,-18.232]	n/a	Hippocampus R
+RH-02_RH2	RH2	171	parahippocampal gyrus R	R	parahippocampal	n/a	[31.851,-13.815,-19.216]	n/a	Hippocampus R
+RH-03_RH3	RH3	172	parahippocampal gyrus R	R	parahippocampal	n/a	[34.990,-12.873,-20.227]	n/a	Hippocampus R
+RH-04_RH4	RH4	173	parahippocampal gyrus R	R	parahippocampal	n/a	[38.251,-11.843,-21.168]	n/a	White R
+RH-05_RH5	RH5	174	fusiform gyrus - anterior R	R	fusiform	anterior	[41.484,-10.780,-22.092]	n/a	White R
+RH-06_RH6	RH6	175	middle temporal gyrus - anterior R	R	middle-temporal	anterior	[44.703,-9.737,-23.105]	n/a	White R
+RH-07_RH7	RH7	176	middle temporal gyrus - anterior R	R	middle-temporal	anterior	[47.953,-8.719,-24.249]	n/a	White R
+RH-08_RH8	RH8	177	middle temporal gyrus - anterior R	R	middle-temporal	anterior	[51.186,-7.661,-25.305]	n/a	White R
+RH-09_RH9	RH9	178	middle temporal gyrus - anterior R	R	middle-temporal	anterior	[54.410,-6.606,-26.390]	n/a	Middle temporal R
+RH-10_RH10	RH10	179	middle temporal gyrus - anterior R	R	middle-temporal	anterior	[57.544,-5.483,-27.335]	n/a	Middle temporal R
+RH-11_RH11	RH11	180	middle temporal gyrus - anterior R	R	middle-temporal	anterior	[60.582,-4.312,-28.151]	n/a	Middle temporal R
+RH-12_RH12	RH12	181	middle temporal gyrus - anterior R	R	middle-temporal	anterior	[63.499,-3.152,-28.841]	n/a	Middle temporal R
+S-01_S1	S1	121	insula - posterior L	L	insula	posterior	[-34.990,-10.700,6.378]	n/a	Insula L
+S-02_S2	S2	122	insula - posterior L	L	insula	posterior	[-37.819,-10.404,8.799]	n/a	Insula L
+S-03_S3	S3	123	postcentral gyrus - inferior L	L	postcentral	inferior	[-40.555,-10.161,11.270]	n/a	Precentral L
+S-04_S4	S4	124	postcentral gyrus - inferior L	L	postcentral	inferior	[-43.226,-9.930,13.799]	n/a	Postcentral L
+S-05_S5	S5	125	postcentral gyrus - inferior L	L	postcentral	inferior	[-45.888,-9.737,16.312]	n/a	White L
+S-06_S6	S6	126	postcentral gyrus - inferior L	L	postcentral	inferior	[-48.520,-9.709,18.607]	n/a	White L
+S-07_S7	S7	127	postcentral gyrus - inferior L	L	postcentral	inferior	[-51.170,-9.705,20.786]	n/a	White L
+S-08_S8	S8	128	postcentral gyrus - inferior L	L	postcentral	inferior	[-53.873,-9.685,22.961]	n/a	Postcentral L
+S-09_S9	S9	129	postcentral gyrus - inferior L	L	postcentral	inferior	[-56.580,-9.926,25.079]	n/a	White L
+S-10_S10	S10	130	postcentral gyrus - inferior L	L	postcentral	inferior	[-59.337,-10.315,27.210]	n/a	White L
+T-01_T1	T1	47	insula - posterior L	L	insula	posterior	[-33.931,-11.511,-3.637]	n/a	Insula L
+T-02_T2	T2	48	insula - posterior L	L	insula	posterior	[-37.231,-11.021,-2.362]	n/a	Insula L
+T-03_T3	T3	49	insula - posterior L	L	insula	posterior	[-40.597,-10.651,-1.106]	n/a	Insula L
+T-04_T4	T4	50	superior temporal gyrus - anterior L	L	superior-temporal	anterior	[-43.770,-10.331,0.178]	n/a	Superior temporal L
+T-05_T5	T5	51	transverse temporal gyrus L	L	transverse-temporal	n/a	[-46.766,-10.031,1.514]	n/a	Superior temporal L
+T-06_T6	T6	52	transverse temporal gyrus L	L	transverse-temporal	n/a	[-49.616,-9.649,2.963]	n/a	Superior temporal L
+T-07_T9	T9	55	transverse temporal gyrus L	L	transverse-temporal	n/a	[-58.435,-8.968,6.954]	n/a	Superior temporal L
+T-08_T10	T10	56	postcentral gyrus - inferior L	L	postcentral	inferior	[-61.480,-8.742,8.337]	n/a	Superior temporal L
+V-01_V1	V1	39	insula - anterior L	L	insula	anterior	[-35.285,2.397,-8.585]	n/a	White L
+V-02_V2	V2	40	insula - anterior L	L	insula	anterior	[-38.477,3.457,-9.260]	n/a	Insula L
+V-03_V3	V3	41	insula - anterior L	L	insula	anterior	[-41.555,4.413,-9.972]	n/a	Insula L
+V-04_V4	V4	42	superior temporal gyrus - anterior L	L	superior-temporal	anterior	[-44.536,5.301,-10.674]	BAD	Superior temporal L
+V-05_V5	V5	43	superior temporal gyrus - anterior L	L	superior-temporal	anterior	[-47.500,6.181,-11.319]	n/a	Superior temporal L
+V-06_V6	V6	44	superior temporal gyrus - anterior L	L	superior-temporal	anterior	[-50.376,7.110,-11.815]	n/a	Superior temporal L
+V-07_V7	V7	45	superior temporal gyrus - anterior L	L	superior-temporal	anterior	[-53.127,8.175,-12.160]	n/a	White L
+V-08_V8	V8	46	superior temporal gyrus - anterior L	L	superior-temporal	anterior	[-55.905,9.332,-12.511]	n/a	Superior temporal L
+W-01_W1	W1	158	insula - posterior L	L	insula	posterior	[-36.136,-21.991,-2.106]	n/a	White L
+W-02_W2	W2	159	transverse temporal gyrus L	L	transverse-temporal	n/a	[-38.786,-23.051,-0.466]	n/a	Insula L
+W-03_W3	W3	160	transverse temporal gyrus L	L	transverse-temporal	n/a	[-41.443,-24.407,1.015]	n/a	Transverse temporal L
+W-04_W4	W4	161	transverse temporal gyrus L	L	transverse-temporal	n/a	[-44.178,-25.988,2.413]	n/a	White L
+W-05_W5	W5	162	superior temporal gyrus - posterior L	L	superior-temporal	posterior	[-46.976,-27.544,3.778]	n/a	White L
+W-06_W6	W6	163	superior temporal gyrus - posterior L	L	superior-temporal	posterior	[-49.805,-29.125,4.977]	n/a	White L
+W-07_W7	W7	164	superior temporal gyrus - posterior L	L	superior-temporal	posterior	[-52.627,-30.651,6.229]	n/a	White L
+W-08_W8	W8	165	superior temporal gyrus - posterior L	L	superior-temporal	posterior	[-55.442,-32.144,7.580]	n/a	White L
+W-09_W9	W9	166	superior temporal gyrus - posterior L	L	superior-temporal	posterior	[-58.238,-33.620,9.007]	n/a	White L
+W-10_W10	W10	167	superior temporal gyrus - middle L	L	superior-temporal	middle	[-61.031,-35.103,10.479]	n/a	White L
+W-11_W11	W11	168	superior temporal gyrus - middle L	L	superior-temporal	middle	[-63.781,-36.618,11.903]	n/a	White L
+W-12_W12	W12	169	superior temporal gyrus - posterior L	L	superior-temporal	posterior	[-66.566,-38.096,13.388]	n/a	Superior temporal L

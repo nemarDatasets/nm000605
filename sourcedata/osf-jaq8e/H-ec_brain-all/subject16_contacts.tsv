@@ -1,0 +1,159 @@
+Head_name	Contact_name	svreg_csv_rank	svreg	L/R	brain	brain2	mni	state_comment	Deskian-Killiany
+LH-01_LH1	LH1	149	n/a	n/a	n/a	n/a	n/a	CUT-LH	Hippocampus L
+LH-02_LH2	LH2	150	n/a	n/a	n/a	n/a	n/a	CUT-LH	Hippocampus L
+LH-03_LH3	LH3	151	n/a	n/a	n/a	n/a	n/a	CUT-LH	Hippocampus L
+LH-04_LH4	LH4	152	n/a	n/a	n/a	n/a	n/a	CUT-LH	Hippocampus L
+LH-05_LH5	LH5	153	n/a	n/a	n/a	n/a	n/a	n/a	White L
+LH-06_LH6	LH6	154	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-43.776,-23.876,-11.440]	n/a	White L
+LH-07_LH7	LH7	155	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-47.217,-22.697,-11.191]	n/a	White L
+LH-08_LH8	LH8	156	middle temporal gyrus - dorsoposterior L	L	middle-temporal	dorsoposterior	[-50.660,-21.573,-11.038]	n/a	Middle temporal L
+LH-09_LH9	LH9	157	superior temporal gyrus - middle L	L	superior-temporal	middle	[-54.077,-20.478,-10.900]	n/a	Middle temporal L
+LH-10_LH10	LH10	158	superior temporal gyrus - middle L	L	superior-temporal	middle	[-57.504,-19.369,-10.673]	n/a	Middle temporal L
+LH-11_LH11	LH11	159	middle temporal gyrus - anterior L	L	middle-temporal	anterior	[-60.916,-18.237,-10.406]	n/a	Middle temporal L
+LH-12_LH12	LH12	160	middle temporal gyrus - anterior L	L	middle-temporal	anterior	[-64.271,-17.083,-10.138]	n/a	Middle temporal L
+LI-01_LI1	LI1	141	insula - anterior L	L	insula	anterior	[-37.376,8.528,-6.086]	n/a	Insula L
+LI-02_LI2	LI2	142	insula - anterior L	L	insula	anterior	[-40.405,9.054,-4.236]	n/a	Insula L
+LI-03_LI3	LI3	143	pars opercularis - inferior L	L	pars-opercularis	inferior	[-43.322,9.590,-2.331]	n/a	Pars opercularis L
+LI-04_LI4	LI4	144	pars opercularis - inferior L	L	pars-opercularis	inferior	[-46.163,10.171,-0.285]	n/a	Pars opercularis L
+LI-05_LI5	LI5	145	pars opercularis - inferior L	L	pars-opercularis	inferior	[-48.977,10.737,1.808]	n/a	Pars opercularis L
+LI-06_LI6	LI6	146	pars opercularis - inferior L	L	pars-opercularis	inferior	[-51.780,11.259,3.937]	n/a	Pars opercularis L
+LI-07_LI7	LI7	147	pars opercularis - inferior L	L	pars-opercularis	inferior	[-54.574,11.720,6.088]	n/a	Pars opercularis L
+LI-08_LI8	LI8	148	pars opercularis - inferior L	L	pars-opercularis	inferior	[-57.369,12.142,8.251]	n/a	Pars opercularis L
+LO-01_LO1	LO1	127	gyrus rectus L	L	rectus	n/a	[-10.912,11.571,-20.063]	n/a	Medial orbitofrontal L
+LO-02_LO2	LO2	128	middle orbitofrontal gyrus L	L	middle-orbitofrontal	n/a	[-13.668,13.754,-18.967]	n/a	Lateral orbitofrontal L
+LO-03_LO3	LO3	129	middle orbitofrontal gyrus L	L	middle-orbitofrontal	n/a	[-16.442,15.962,-17.750]	n/a	Lateral orbitofrontal L
+LO-04_LO4	LO4	130	posterior orbitofrontal gyrus L	L	posterior-orbitofrontal	n/a	[-19.226,18.193,-16.419]	n/a	White L
+LO-05_LO5	LO5	131	posterior orbitofrontal gyrus L	L	posterior-orbitofrontal	n/a	[-21.940,20.423,-15.043]	n/a	White L
+LO-06_LO6	LO6	132	posterior orbitofrontal gyrus L	L	posterior-orbitofrontal	n/a	[-24.618,22.661,-13.687]	n/a	White L
+LO-07_LO7	LO7	133	lateral orbitofrontal gyrus - posterior L	L	lateral-orbitofrontal	posterior	[-27.260,24.907,-12.317]	n/a	White L
+LO-08_LO8	LO8	134	lateral orbitofrontal gyrus - posterior L	L	lateral-orbitofrontal	posterior	[-29.924,27.077,-10.919]	n/a	White L
+LO-09_LO9	LO9	135	lateral orbitofrontal gyrus - posterior L	L	lateral-orbitofrontal	posterior	[-32.576,29.210,-9.510]	n/a	White L
+LO-10_LO10	LO10	136	anterior orbitofrontal gyrus L	L	anterior-orbitofrontal	n/a	[-35.212,31.254,-8.035]	n/a	White L
+LO-11_LO11	LO11	137	pars orbitalis L	L	pars-orbitalis	n/a	[-37.846,33.209,-6.443]	n/a	White L
+LO-12_LO12	LO12	138	pars orbitalis L	L	pars-orbitalis	n/a	[-40.483,35.241,-4.888]	n/a	White L
+LO-13_LO13	LO13	139	pars triangularis - anterior L	L	pars-triangularis	anterior	[-43.095,37.412,-3.476]	n/a	White L
+LO-14_LO14	LO14	140	pars triangularis - anterior L	L	pars-triangularis	anterior	[-45.796,39.592,-2.138]	n/a	White L
+RA-01_RA1	RA1	1	parahippocampal gyrus R	R	parahippocampal	n/a	[22.738,-1.180,-21.113]	CUT-RA	Amygdala R
+RA-02_RA2	RA2	2	temporal pole R	R	temporal-pole	n/a	[26.010,-0.019,-22.178]	CUT-RA	Amygdala R
+RA-03_RA3	RA3	3	n/a	n/a	n/a	n/a	n/a	CUT-RA	Amygdala R
+RA-04_RA4	RA4	4	temporal pole R	R	temporal-pole	n/a	[32.724,2.057,-24.210]	n/a	Insula R
+RA-05_RA5	RA5	5	temporal pole R	R	temporal-pole	n/a	[36.217,2.814,-25.312]	n/a	White R
+RA-06_RA6	RA6	6	temporal pole R	R	temporal-pole	n/a	[39.694,3.473,-26.499]	n/a	White R
+RA-07_RA7	RA7	7	superior temporal gyrus - anterior R	R	superior-temporal	anterior	[43.147,4.224,-27.683]	CUT-RA2	White R
+RA-08_RA8	RA8	8	temporal pole R	R	temporal-pole	n/a	[46.639,5.110,-28.924]	CUT-RA2	White R
+RA-09_RA9	RA9	9	temporal pole R	R	temporal-pole	n/a	[50.121,6.109,-30.188]	CUT-RA2	White R
+RA-10_RA10	RA10	10	temporal pole R	R	temporal-pole	n/a	[53.486,7.122,-31.401]	CUT-RA2	Middle temporal R
+RC-01_RC1	RC1	69	insula - anterior R	R	insula	anterior	[42.547,-0.404,-3.035]	n/a	Insula R
+RC-02_RC2	RC2	70	precentral gyrus - inferior R	R	precentral	inferior	[45.179,0.058,0.136]	n/a	Precentral R
+RC-03_RC3	RC3	71	precentral gyrus - inferior R	R	precentral	inferior	[47.795,0.519,3.273]	n/a	Precentral R
+RC-04_RC4	RC4	72	precentral gyrus - inferior R	R	precentral	inferior	[50.342,0.979,6.402]	n/a	Precentral R
+RC-05_RC5	RC5	73	precentral gyrus - inferior R	R	precentral	inferior	[52.784,1.456,9.581]	n/a	White R
+RC-06_RC6	RC6	74	precentral gyrus - inferior R	R	precentral	inferior	[55.199,1.771,12.740]	n/a	White R
+RC-07_RC7	RC7	75	precentral gyrus - inferior R	R	precentral	inferior	[57.665,1.955,15.937]	n/a	Precentral R
+RC-08_RC8	RC8	76	precentral gyrus - inferior R	R	precentral	inferior	[60.043,2.114,19.264]	n/a	Precentral R
+RC-09_RC9	RC9	77	precentral gyrus - inferior R	R	precentral	inferior	[62.332,2.279,22.640]	n/a	Precentral R
+RC-10_RC10	RC10	78	precentral gyrus - inferior R	R	precentral	inferior	[64.709,2.442,26.011]	n/a	Precentral R
+RF-01_RF1	RF1	33	fusiform gyrus - anterior R	R	fusiform	anterior	[35.836,-26.119,-23.615]	n/a	White R
+RF-02_RF2	RF2	34	fusiform gyrus - anterior R	R	fusiform	anterior	[39.512,-25.751,-23.843]	n/a	Fusiform R
+RF-03_RF3	RF3	35	fusiform gyrus - anterior R	R	fusiform	anterior	[43.156,-25.386,-24.028]	n/a	Inferior temporal R
+RF-04_RF4	RF4	36	fusiform gyrus - anterior R	R	fusiform	anterior	[46.776,-24.983,-24.076]	n/a	Inferior temporal R
+RF-05_RF5	RF5	37	inferior temporal gyrus - anterior R	R	inferior-temporal	anterior	[50.343,-24.587,-24.078]	n/a	White R
+RF-06_RF6	RF6	38	inferior temporal gyrus - middle R	R	inferior-temporal	middle	[53.957,-24.263,-24.077]	n/a	White R
+RF-07_RF7	RF7	39	inferior temporal gyrus - middle R	R	inferior-temporal	middle	[57.650,-23.925,-23.958]	n/a	Inferior temporal R
+RF-08_RF8	RF8	40	inferior temporal gyrus - middle R	R	inferior-temporal	middle	[61.339,-23.550,-23.696]	n/a	Inferior temporal R
+RF-09_RF9	RF9	41	middle temporal gyrus - middle R	R	middle-temporal	middle	[65.028,-23.156,-23.354]	n/a	Inferior temporal R
+RF-10_RF10	RF10	42	middle temporal gyrus - middle R	R	middle-temporal	middle	[68.741,-22.743,-22.975]	n/a	Inferior temporal R
+RG-01_RG1	RG1	103	fusiform gyrus - posterior R	R	fusiform	posterior	[29.558,-48.442,-10.651]	n/a	White R
+RG-02_RG2	RG2	104	lingual gyrus - anterior R	R	lingual	anterior	[32.779,-47.994,-8.597]	n/a	White R
+RG-03_RG3	RG3	105	fusiform gyrus - posterior R	R	fusiform	posterior	[35.780,-47.522,-6.623]	n/a	White R
+RG-04_RG4	RG4	106	n/a	n/a	n/a	n/a	n/a	n/a	White R
+RG-05_RG5	RG5	107	n/a	n/a	n/a	n/a	n/a	n/a	White R
+RG-06_RG6	RG6	108	middle temporal gyrus - ventroposterior R	R	middle-temporal	ventroposterior	[45.243,-46.396,-1.278]	n/a	White R
+RG-07_RG7	RG7	109	middle temporal gyrus - ventroposterior R	R	middle-temporal	ventroposterior	[48.506,-46.051,0.533]	n/a	White R
+RG-08_RG8	RG8	110	middle temporal gyrus - ventroposterior R	R	middle-temporal	ventroposterior	[51.733,-45.691,2.400]	n/a	Banks sts R
+RG-09_RG9	RG9	111	middle temporal gyrus - dorsoposterior R	R	middle-temporal	dorsoposterior	[54.885,-45.407,4.184]	n/a	Banks sts R
+RG-10_RG10	RG10	112	middle temporal gyrus - dorsoposterior R	R	middle-temporal	dorsoposterior	[58.028,-45.228,5.897]	n/a	Banks sts R
+RG-11_RG11	RG11	113	superior temporal gyrus - middle R	R	superior-temporal	middle	[61.182,-45.147,7.555]	n/a	Banks sts R
+RG-12_RG12	RG12	114	superior temporal gyrus - middle R	R	superior-temporal	middle	[64.385,-45.115,9.196]	n/a	Superior temporal R
+RG-13_RG13	RG13	115	superior temporal gyrus - middle R	R	superior-temporal	middle	[67.649,-45.068,10.874]	n/a	Superior temporal R
+RG-14_RG14	RG14	116	n/a	n/a	n/a	n/a	n/a	BAD	N/A
+RH-01_RH1	RH1	11	parahippocampal gyrus R	R	parahippocampal	n/a	[32.349,-16.135,-16.042]	BAD	Hippocampus R
+RH-02_RH2	RH2	12	parahippocampal gyrus R	R	parahippocampal	n/a	[35.769,-14.948,-17.015]	n/a	Hippocampus R
+RH-03_RH3	RH3	13	parahippocampal gyrus R	R	parahippocampal	n/a	[39.156,-13.877,-18.139]	n/a	White R
+RH-04_RH4	RH4	14	fusiform gyrus - anterior R	R	fusiform	anterior	[42.443,-12.833,-19.195]	n/a	White R
+RH-05_RH5	RH5	15	n/a	n/a	n/a	n/a	n/a	n/a	White R
+RH-06_RH6	RH6	16	superior temporal gyrus - middle R	R	superior-temporal	middle	[49.161,-10.668,-20.954]	n/a	White R
+RH-07_RH7	RH7	17	superior temporal gyrus - middle R	R	superior-temporal	middle	[52.614,-9.494,-21.538]	n/a	White R
+RH-08_RH8	RH8	18	superior temporal gyrus - middle R	R	superior-temporal	middle	[56.082,-8.292,-22.043]	n/a	White R
+RH-09_RH9	RH9	19	middle temporal gyrus - anterior R	R	middle-temporal	anterior	[59.574,-7.144,-22.624]	n/a	White R
+RH-10_RH10	RH10	20	middle temporal gyrus - anterior R	R	middle-temporal	anterior	[63.045,-6.027,-23.240]	n/a	Middle temporal R
+RI-01_RI1	RI1	59	insula - anterior R	R	insula	anterior	[37.076,8.153,-1.555]	n/a	White R
+RI-02_RI2	RI2	60	insula - anterior R	R	insula	anterior	[39.717,9.899,1.152]	n/a	Insula R
+RI-03_RI3	RI3	61	pars opercularis - inferior R	R	pars-opercularis	inferior	[42.319,11.691,3.905]	n/a	Pars opercularis R
+RI-04_RI4	RI4	62	pars opercularis - inferior R	R	pars-opercularis	inferior	[44.803,13.498,6.602]	n/a	White R
+RI-05_RI5	RI5	63	pars opercularis - inferior R	R	pars-opercularis	inferior	[47.137,15.255,9.275]	n/a	White R
+RI-06_RI6	RI6	64	pars opercularis - inferior R	R	pars-opercularis	inferior	[49.443,16.937,12.032]	n/a	White R
+RI-07_RI7	RI7	65	pars triangularis - posterior R	R	pars-triangularis	posterior	[51.859,18.493,14.761]	n/a	White R
+RI-08_RI8	RI8	66	pars triangularis - posterior R	R	pars-triangularis	posterior	[54.403,19.942,17.413]	n/a	White R
+RI-09_RI9	RI9	67	pars triangularis - posterior R	R	pars-triangularis	posterior	[57.016,21.355,19.988]	n/a	Pars opercularis R
+RI-10_RI10	RI10	68	pars triangularis - posterior R	R	pars-triangularis	posterior	[59.638,22.807,22.568]	n/a	Pars opercularis R
+RJ-01_RJ1	RJ1	21	n/a	n/a	n/a	n/a	n/a	CUT-RJ	Hippocampus R
+RJ-02_RJ2	RJ2	22	n/a	n/a	n/a	n/a	n/a	CUT-RJ	Hippocampus R
+RJ-03_RJ3	RJ3	23	n/a	n/a	n/a	n/a	n/a	CUT-RJ	Hippocampus R
+RJ-04_RJ4	RJ4	24	fusiform gyrus - anterior R	R	fusiform	anterior	[40.086,-27.119,-13.971]	n/a	White R
+RJ-05_RJ5	RJ5	25	fusiform gyrus - anterior R	R	fusiform	anterior	[43.706,-27.293,-14.052]	n/a	White R
+RJ-06_RJ6	RJ6	26	n/a	n/a	n/a	n/a	n/a	n/a	White R
+RJ-07_RJ7	RJ7	27	n/a	n/a	n/a	n/a	n/a	n/a	White R
+RJ-08_RJ10	RJ10	30	middle temporal gyrus - middle R	R	middle-temporal	middle	[61.986,-28.161,-13.697]	n/a	White R
+RJ-09_RJ11	RJ11	31	middle temporal gyrus - middle R	R	middle-temporal	middle	[65.642,-28.254,-13.271]	n/a	Middle temporal R
+RJ-10_RJ12	RJ12	32	middle temporal gyrus - middle R	R	middle-temporal	middle	[69.279,-28.336,-12.777]	n/a	Middle temporal R
+RO-01_RO1	RO1	87	gyrus rectus R	R	rectus	n/a	[10.825,15.847,-19.205]	n/a	Lateral orbitofrontal R
+RO-02_RO2	RO2	88	middle orbitofrontal gyrus R	R	middle-orbitofrontal	n/a	[14.102,17.174,-18.301]	n/a	Lateral orbitofrontal R
+RO-03_RO3	RO3	89	middle orbitofrontal gyrus R	R	middle-orbitofrontal	n/a	[17.443,18.520,-17.361]	n/a	White R
+RO-04_RO4	RO4	90	posterior orbitofrontal gyrus R	R	posterior-orbitofrontal	n/a	[20.833,19.853,-16.435]	n/a	White R
+RO-05_RO5	RO5	91	posterior orbitofrontal gyrus R	R	posterior-orbitofrontal	n/a	[24.275,21.158,-15.530]	n/a	Lateral orbitofrontal R
+RO-06_RO6	RO6	92	posterior orbitofrontal gyrus R	R	posterior-orbitofrontal	n/a	[27.761,22.471,-14.586]	CUT-RO	White R
+RO-07_RO7	RO7	93	pars orbitalis R	R	pars-orbitalis	n/a	[31.302,23.730,-13.609]	CUT-RO	White R
+RO-08_RO8	RO8	94	pars orbitalis R	R	pars-orbitalis	n/a	[34.858,24.905,-12.609]	CUT-RO	White R
+RO-09_RO9	RO9	95	lateral orbitofrontal gyrus - posterior R	R	lateral-orbitofrontal	posterior	[38.405,26.046,-11.609]	CUT-RO	White R
+RO-10_RO10	RO10	96	lateral orbitofrontal gyrus - posterior R	R	lateral-orbitofrontal	posterior	[41.917,27.137,-10.548]	CUT-RO	Lateral orbitofrontal R
+RO-11_RO11	RO11	97	pars orbitalis R	R	pars-orbitalis	n/a	[45.388,28.285,-9.427]	CUT-RO	Pars orbitalis R
+RO-12_RO12	RO12	98	pars triangularis - anterior R	R	pars-triangularis	anterior	[48.807,29.553,-8.379]	CUT-RO	Pars triangularis R
+RO-13_RO13	RO13	99	pars triangularis - anterior R	R	pars-triangularis	anterior	[52.185,30.858,-7.387]	n/a	Pars triangularis R
+RO-14_RO14	RO14	100	pars triangularis - anterior R	R	pars-triangularis	anterior	[55.598,32.156,-6.456]	n/a	Pars triangularis R
+RO-15_RO15	RO15	101	pars triangularis - anterior R	R	pars-triangularis	anterior	[59.045,33.470,-5.558]	n/a	N/A
+RO-16_RO16	RO16	102	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+RP-01_RP1	RP1	117	cingulate gyrus - anterior R	R	cingulate	anterior	[5.725,37.959,-0.894]	CUT-RP	Rostral ant cing R
+RP-02_RP2	RP2	118	cingulate gyrus - anterior R	R	cingulate	anterior	[8.495,40.651,-0.327]	CUT-RP	Rostral ant cing R
+RP-03_RP3	RP3	119	cingulate gyrus - anterior R	R	cingulate	anterior	[11.364,43.239,0.219]	n/a	Medial orbitofrontal R
+RP-04_RP4	RP4	120	superior frontal gyrus - anterior R	R	superior-frontal	anterior	[14.236,45.786,0.706]	n/a	White R
+RP-05_RP5	RP5	121	n/a	n/a	n/a	n/a	n/a	n/a	White R
+RP-06_RP6	RP6	122	n/a	n/a	n/a	n/a	n/a	n/a	White R
+RP-07_RP7	RP7	123	transverse frontal gyrus - lateral R	R	transverse-frontal	lateral	[21.741,53.323,2.021]	n/a	White R
+RP-08_RP8	RP8	124	transverse frontal gyrus - lateral R	R	transverse-frontal	lateral	[24.345,55.917,2.415]	n/a	Rostral mid front R
+RP-09_RP9	RP9	125	transverse frontal gyrus - lateral R	R	transverse-frontal	lateral	[26.879,58.562,2.844]	n/a	Rostral mid front R
+RP-10_RP10	RP10	126	middle frontal gyrus - anterior R	R	middle-frontal	anterior	[29.364,61.155,3.263]	n/a	Rostral mid front R
+RT-01_RT1	RT1	51	insula - posterior R	R	insula	posterior	[40.139,-6.254,-6.410]	n/a	Insula R
+RT-02_RT2	RT2	52	insula - posterior R	R	insula	posterior	[40.139,-6.254,-6.410]	n/a	Insula R
+RT-03_RT3	RT3	53	insula - posterior R	R	insula	posterior	[40.139,-6.254,-6.410]	n/a	Superior temporal R
+RT-04_RT4	RT4	54	insula - posterior R	R	insula	posterior	[40.139,-6.254,-6.410]	n/a	Superior temporal R
+RT-05_RT5	RT5	55	insula - posterior R	R	insula	posterior	[40.139,-6.254,-6.410]	n/a	White R
+RT-06_RT6	RT6	56	insula - posterior R	R	insula	posterior	[40.139,-6.254,-6.410]	n/a	White R
+RT-07_RT7	RT7	57	insula - posterior R	R	insula	posterior	[40.139,-6.254,-6.410]	n/a	Superior temporal R
+RT-08_RT8	RT8	58	insula - posterior R	R	insula	posterior	[40.139,-6.254,-6.410]	n/a	Superior temporal R
+RV-01_RV1	RV1	43	posterior orbitofrontal gyrus R	R	posterior-orbitofrontal	n/a	[30.614,15.649,-22.363]	n/a	Lateral orbitofrontal R
+RV-02_RV2	RV2	44	temporal pole R	R	temporal-pole	n/a	[34.449,15.887,-22.136]	n/a	Lateral orbitofrontal R
+RV-03_RV3	RV3	45	temporal pole R	R	temporal-pole	n/a	[38.280,15.989,-21.949]	CUT-RV	Lateral orbitofrontal R
+RV-04_RV4	RV4	46	temporal pole R	R	temporal-pole	n/a	[42.064,16.104,-21.784]	CUT-RV	Superior temporal R
+RV-05_RV5	RV5	47	temporal pole R	R	temporal-pole	n/a	[45.759,16.316,-21.559]	n/a	Superior temporal R
+RV-06_RV6	RV6	48	temporal pole R	R	temporal-pole	n/a	[49.362,16.608,-21.285]	n/a	Superior temporal R
+RV-07_RV7	RV7	49	temporal pole R	R	temporal-pole	n/a	[52.905,16.946,-20.985]	n/a	Superior temporal R
+RV-08_RV8	RV8	50	temporal pole R	R	temporal-pole	n/a	[56.351,17.278,-20.651]	n/a	Superior temporal R
+RW-01_RW1	RW1	79	superior temporal gyrus - anterior R	R	superior-temporal	anterior	[41.395,-12.806,-11.228]	n/a	White R
+RW-02_RW2	RW2	80	superior temporal gyrus - anterior R	R	superior-temporal	anterior	[44.873,-13.001,-10.423]	n/a	White R
+RW-03_RW3	RW3	81	superior temporal gyrus - middle R	R	superior-temporal	middle	[48.472,-13.252,-9.632]	n/a	White R
+RW-04_RW4	RW4	82	superior temporal gyrus - middle R	R	superior-temporal	middle	[52.058,-13.478,-8.752]	n/a	White R
+RW-05_RW5	RW5	83	superior temporal gyrus - middle R	R	superior-temporal	middle	[55.673,-13.704,-7.809]	n/a	White R
+RW-06_RW6	RW6	84	superior temporal gyrus - middle R	R	superior-temporal	middle	[59.318,-13.920,-6.765]	n/a	White R
+RW-07_RW7	RW7	85	superior temporal gyrus - middle R	R	superior-temporal	middle	[62.948,-14.138,-5.599]	n/a	White R
+RW-08_RW8	RW8	86	superior temporal gyrus - middle R	R	superior-temporal	middle	[66.482,-14.375,-4.238]	n/a	White R

@@ -1,0 +1,29 @@
+{
+  "Name": "Speech envelope tracking in Heschl's gyrus and STG: preprocessed SEEG (OSF jaq8e) - private NEMAR copy, derivative",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "OSF jaq8e contributors (wenyuan)"
+  ],
+  "HowToAcknowledge": "Cite the OSF project https://osf.io/jaq8e/ and the article 'Linear phase property of speech envelope tracking response in Heschl's gyrus and superior temporal gyrus', Cortex (2025), doi:10.1016/j.cortex.2025.02.015.",
+  "ReferencesAndLinks": [
+    "https://osf.io/jaq8e/",
+    "https://doi.org/10.1016/j.cortex.2025.02.015"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/jaq8e/"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' preprocessing (OSF jaq8e 'PreprocessedSEEG')",
+      "Description": "Preprocessed SEEG at 128 Hz, 8 speech trials concatenated; contacts with/without epileptic spikes in separate files."
+    },
+    {
+      "Name": "dep1024b_conv.py",
+      "Description": "Per subject one BrainVision float32 run (pre + pre_cut contacts + speech envelope); release MATs in sourcedata (header day 01). Code in code/."
+    }
+  ]
+}

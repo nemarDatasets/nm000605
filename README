@@ -1,0 +1,26 @@
+# Speech-envelope tracking SEEG, preprocessed (OSF jaq8e) - PRIVATE NEMAR COPY, DERIVATIVE
+
+Private NEMAR copy of OSF project osf.io/jaq8e (SEEG_linear_phase_property); do not publish. The OSF project states the licence "CC-By Attribution 4.0 International" (CC-BY-4.0). This copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private"; then: preprocessed and epoched time series count). Publication, release or any change of visibility is not authorised for this copy.
+
+## Source and licence
+- OSF project "SEEG_linear_phase_property" (https://osf.io/jaq8e/): "data and code associated with the paper titled 'Linear
+  phase property of speech envelope tracking response in Heschl's gyrus and superior temporal gyrus' (accepted in Cortex)".
+  Licence on the OSF project: "CC-By Attribution 4.0 International".
+- Release README: "TMP-subj[i]_pre.mat: SEEG signal of contacts without epileptic spikes for subject i";
+  "TMP-subj[i]_pre_cut.mat: SEEG signal of contacts with epileptic spikes for subject i. Note: Not all subjects have epileptic
+  spikes"; "ENV_low_fullwave.mat: Concatenated envelope of 8 trials"; "H-ec_brain-new.mat: Information about all contacts".
+
+## Contents
+- 19 participants (`sub-NN` = release subject number; subjects 6, 12 and 15 are not in the release), one run each
+  (`task-speech`), 25.1750 h in total. PREPROCESSED by the authors, not raw.
+- Sampling rate: the release does not state it for the SEEG arrays. Every array has exactly as many samples as the released
+  speech envelope (`fs` = 128 in ENV_low-fullwave.mat), and the 8 trial durations in ENV_duration.mat sum to that length at
+  128 Hz, so the runs are written at 128 Hz.
+- Each run = the 8 speech trials concatenated by the authors (discontinuous at trial boundaries; `events.tsv` gives the trials).
+  Channels: contacts of `_pre` (status good) followed by contacts of `_pre_cut` (status bad, "epileptic spikes"), then `ENV`
+  (MISC) = the released speech envelope (same stimulus for every subject). Names and coordinates come from H-ec_brain-new.mat
+  when its rows for the subject match the data rows (19 of 19 subjects); otherwise channels are named
+  pre001.../cut001... and no coordinates are written. Coordinates are as released (space not stated).
+- Values: float32 of the release float64 (relative error <= 6e-8, code/precision_report.json). The exact release MATs are in
+  `sourcedata/osf-jaq8e/` (MAT text-header creation day set to 01, data bytes identical), with the contact tables as TSV
+  (H-ec_brain-new.mat also as MAT; H-ec_brain-all.mat only as one TSV per release subject index).

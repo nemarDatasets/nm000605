@@ -1,0 +1,13 @@
+{
+  "e_dura_s": [
+    708.0,
+    570.0,
+    592.0,
+    622.0,
+    736.0,
+    558.0,
+    604.0,
+    380.0
+  ],
+  "description": "ENV_duration.mat: duration of each of the 8 speech trials (s); sum x 128 Hz = samples of the concatenated data"
+}

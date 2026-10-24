@@ -1,0 +1,78 @@
+[
+{
+"stem": "sub-01_task-speech_ieeg",
+"max_rel_err_f32": 5.9599431070401664e-08
+},
+{
+"stem": "sub-02_task-speech_ieeg",
+"max_rel_err_f32": 5.959980680340243e-08
+},
+{
+"stem": "sub-03_task-speech_ieeg",
+"max_rel_err_f32": 5.9600903372366765e-08
+},
+{
+"stem": "sub-04_task-speech_ieeg",
+"max_rel_err_f32": 5.959236669411706e-08
+},
+{
+"stem": "sub-05_task-speech_ieeg",
+"max_rel_err_f32": 5.960051298121373e-08
+},
+{
+"stem": "sub-07_task-speech_ieeg",
+"max_rel_err_f32": 5.9600169731668306e-08
+},
+{
+"stem": "sub-08_task-speech_ieeg",
+"max_rel_err_f32": 5.9592327349558795e-08
+},
+{
+"stem": "sub-09_task-speech_ieeg",
+"max_rel_err_f32": 5.9589497481671984e-08
+},
+{
+"stem": "sub-10_task-speech_ieeg",
+"max_rel_err_f32": 5.959630276037623e-08
+},
+{
+"stem": "sub-11_task-speech_ieeg",
+"max_rel_err_f32": 5.9597560743057245e-08
+},
+{
+"stem": "sub-13_task-speech_ieeg",
+"max_rel_err_f32": 5.9601447886422956e-08
+},
+{
+"stem": "sub-14_task-speech_ieeg",
+"max_rel_err_f32": 5.958405814313053e-08
+},
+{
+"stem": "sub-16_task-speech_ieeg",
+"max_rel_err_f32": 5.9598904561433745e-08
+},
+{
+"stem": "sub-17_task-speech_ieeg",
+"max_rel_err_f32": 5.95932219726313e-08
+},
+{
+"stem": "sub-18_task-speech_ieeg",
+"max_rel_err_f32": 5.959750098458638e-08
+},
+{
+"stem": "sub-19_task-speech_ieeg",
+"max_rel_err_f32": 5.960313310093419e-08
+},
+{
+"stem": "sub-20_task-speech_ieeg",
+"max_rel_err_f32": 5.959893573407659e-08
+},
+{
+"stem": "sub-21_task-speech_ieeg",
+"max_rel_err_f32": 5.959990795227178e-08
+},
+{
+"stem": "sub-22_task-speech_ieeg",
+"max_rel_err_f32": 5.9594818772599973e-08
+}
+]

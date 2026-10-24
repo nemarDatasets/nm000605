@@ -1,0 +1,12 @@
+{
+  "SpatialReference": "n/a (coordinate space not stated in the release)",
+  "hemisphere": {
+    "Description": "hemisphere (H-ec_brain-new.mat column 3)"
+  },
+  "region": {
+    "Description": "cortex region (column 4)"
+  },
+  "subregion": {
+    "Description": "sub-region (column 5)"
+  }
+}

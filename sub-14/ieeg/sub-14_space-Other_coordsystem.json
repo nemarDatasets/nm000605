@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "Coordinates as released in H-ec_brain-new.mat columns 6-8 (X, Y, Z); the coordinate space is not stated in the release (likely a standard template space)."
+}

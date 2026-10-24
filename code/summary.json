@@ -1,0 +1,194 @@
+{
+ "mode": "jaq",
+ "runs": 19,
+ "subjects": [
+  "sub-01",
+  "sub-02",
+  "sub-03",
+  "sub-04",
+  "sub-05",
+  "sub-07",
+  "sub-08",
+  "sub-09",
+  "sub-10",
+  "sub-11",
+  "sub-13",
+  "sub-14",
+  "sub-16",
+  "sub-17",
+  "sub-18",
+  "sub-19",
+  "sub-20",
+  "sub-21",
+  "sub-22"
+ ],
+ "n_subjects": 19,
+ "hours": 25.175,
+ "rt_all": true,
+ "sourcedata_identical_after_header": true,
+ "max_rel_err_f32": 5.960313310093419e-08,
+ "qc": {
+  "1": {
+   "n_pre": 167,
+   "n_cut": 0,
+   "table_good": 167,
+   "table_cut": 0,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub1_pre.mat": true
+  },
+  "2": {
+   "n_pre": 136,
+   "n_cut": 40,
+   "table_good": 136,
+   "table_cut": 40,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub2_pre.mat": true,
+   "mat_identical_after_header_TMP-sub2_pre_cut.mat": true
+  },
+  "3": {
+   "n_pre": 175,
+   "n_cut": 0,
+   "table_good": 175,
+   "table_cut": 0,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub3_pre.mat": true
+  },
+  "4": {
+   "n_pre": 118,
+   "n_cut": 0,
+   "table_good": 118,
+   "table_cut": 0,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub4_pre.mat": true
+  },
+  "5": {
+   "n_pre": 156,
+   "n_cut": 0,
+   "table_good": 156,
+   "table_cut": 0,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub5_pre.mat": true
+  },
+  "7": {
+   "n_pre": 104,
+   "n_cut": 0,
+   "table_good": 104,
+   "table_cut": 0,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub7_pre.mat": true
+  },
+  "8": {
+   "n_pre": 120,
+   "n_cut": 6,
+   "table_good": 120,
+   "table_cut": 6,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub8_pre.mat": true,
+   "mat_identical_after_header_TMP-sub8_pre_cut.mat": true
+  },
+  "9": {
+   "n_pre": 111,
+   "n_cut": 0,
+   "table_good": 111,
+   "table_cut": 0,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub9_pre.mat": true
+  },
+  "10": {
+   "n_pre": 153,
+   "n_cut": 0,
+   "table_good": 153,
+   "table_cut": 0,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub10_pre.mat": true
+  },
+  "11": {
+   "n_pre": 115,
+   "n_cut": 5,
+   "table_good": 115,
+   "table_cut": 5,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub11_pre.mat": true,
+   "mat_identical_after_header_TMP-sub11_pre_cut.mat": true
+  },
+  "13": {
+   "n_pre": 145,
+   "n_cut": 0,
+   "table_good": 145,
+   "table_cut": 0,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub13_pre.mat": true
+  },
+  "14": {
+   "n_pre": 74,
+   "n_cut": 0,
+   "table_good": 74,
+   "table_cut": 0,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub14_pre.mat": true
+  },
+  "16": {
+   "n_pre": 122,
+   "n_cut": 17,
+   "table_good": 122,
+   "table_cut": 17,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub16_pre.mat": true,
+   "mat_identical_after_header_TMP-sub16_pre_cut.mat": true
+  },
+  "17": {
+   "n_pre": 102,
+   "n_cut": 13,
+   "table_good": 102,
+   "table_cut": 13,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub17_pre.mat": true,
+   "mat_identical_after_header_TMP-sub17_pre_cut.mat": true
+  },
+  "18": {
+   "n_pre": 105,
+   "n_cut": 27,
+   "table_good": 105,
+   "table_cut": 27,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub18_pre.mat": true,
+   "mat_identical_after_header_TMP-sub18_pre_cut.mat": true
+  },
+  "19": {
+   "n_pre": 172,
+   "n_cut": 2,
+   "table_good": 172,
+   "table_cut": 2,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub19_pre.mat": true,
+   "mat_identical_after_header_TMP-sub19_pre_cut.mat": true
+  },
+  "20": {
+   "n_pre": 120,
+   "n_cut": 4,
+   "table_good": 120,
+   "table_cut": 4,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub20_pre.mat": true,
+   "mat_identical_after_header_TMP-sub20_pre_cut.mat": true
+  },
+  "21": {
+   "n_pre": 151,
+   "n_cut": 3,
+   "table_good": 151,
+   "table_cut": 3,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub21_pre.mat": true,
+   "mat_identical_after_header_TMP-sub21_pre_cut.mat": true
+  },
+  "22": {
+   "n_pre": 52,
+   "n_cut": 19,
+   "table_good": 52,
+   "table_cut": 19,
+   "names_from_table": true,
+   "mat_identical_after_header_TMP-sub22_pre.mat": true,
+   "mat_identical_after_header_TMP-sub22_pre_cut.mat": true
+  }
+ }
+}

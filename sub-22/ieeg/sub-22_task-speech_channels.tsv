@@ -1,0 +1,73 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+CF3	SEEG	n/a	n/a	n/a	128.0	n/a	CF	good	n/a	release TMP-sub22_pre row 1; R postcentral / n/a
+CF4	SEEG	n/a	n/a	n/a	128.0	n/a	CF	good	n/a	release TMP-sub22_pre row 2; R postcentral / n/a
+CF5	SEEG	n/a	n/a	n/a	128.0	n/a	CF	good	n/a	release TMP-sub22_pre row 3; R postcentral / n/a
+CF6	SEEG	n/a	n/a	n/a	128.0	n/a	CF	good	n/a	release TMP-sub22_pre row 4; R postcentral / n/a
+Cm1	SEEG	n/a	n/a	n/a	128.0	n/a	Cm	good	n/a	release TMP-sub22_pre row 5; R cingulate / n/a
+Cm4	SEEG	n/a	n/a	n/a	128.0	n/a	Cm	good	n/a	release TMP-sub22_pre row 6; R precentral / n/a
+Cm5	SEEG	n/a	n/a	n/a	128.0	n/a	Cm	good	n/a	release TMP-sub22_pre row 7; R precentral / n/a
+Cm6	SEEG	n/a	n/a	n/a	128.0	n/a	Cm	good	n/a	release TMP-sub22_pre row 8; R precentral / n/a
+Cm7	SEEG	n/a	n/a	n/a	128.0	n/a	Cm	good	n/a	release TMP-sub22_pre row 9; R precentral / n/a
+Cm8	SEEG	n/a	n/a	n/a	128.0	n/a	Cm	good	n/a	release TMP-sub22_pre row 10; R precentral / n/a
+Cm9	SEEG	n/a	n/a	n/a	128.0	n/a	Cm	good	n/a	release TMP-sub22_pre row 11; R precentral / n/a
+F1m1	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 12; R cingulate / n/a
+F1m2	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 13; R cingulate / n/a
+F1m6	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 14; R superior-frontal / n/a
+F1m7	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 15; R superior-frontal / n/a
+F1m8	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 16; R superior-frontal / n/a
+F2a7	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 17; R superior-frontal / n/a
+F2m1	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 18; R superior-frontal / n/a
+F2m2	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 19; R superior-frontal / n/a
+F2m3	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 20; R superior-frontal / n/a
+F2m4	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 21; R middle-frontal / n/a
+F2m5	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 22; R middle-frontal / n/a
+F2m6	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 23; R middle-frontal / n/a
+F2m7	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 24; R middle-frontal / n/a
+F2p4	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 25; R middle-frontal / n/a
+F2p5	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 26; R middle-frontal / n/a
+F3a1	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 27; R middle-frontal / n/a
+F3a2	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 28; R middle-frontal / n/a
+F3a3	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 29; R middle-frontal / n/a
+F3a5	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 30; R middle-frontal / n/a
+F3a6	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 31; R middle-frontal / n/a
+F3a7	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 32; R middle-frontal / n/a
+F3a8	SEEG	n/a	n/a	n/a	128.0	n/a	F	good	n/a	release TMP-sub22_pre row 33; R middle-frontal / n/a
+Hm1	SEEG	n/a	n/a	n/a	128.0	n/a	Hm	good	n/a	release TMP-sub22_pre row 34; R middle-temporal / n/a
+Hm2	SEEG	n/a	n/a	n/a	128.0	n/a	Hm	good	n/a	release TMP-sub22_pre row 35; R middle-temporal / n/a
+Hm3	SEEG	n/a	n/a	n/a	128.0	n/a	Hm	good	n/a	release TMP-sub22_pre row 36; R middle-temporal / n/a
+Hm4	SEEG	n/a	n/a	n/a	128.0	n/a	Hm	good	n/a	release TMP-sub22_pre row 37; R middle-temporal / n/a
+Hm5	SEEG	n/a	n/a	n/a	128.0	n/a	Hm	good	n/a	release TMP-sub22_pre row 38; R middle-temporal / n/a
+Hm6	SEEG	n/a	n/a	n/a	128.0	n/a	Hm	good	n/a	release TMP-sub22_pre row 39; R middle-temporal / n/a
+Hm7	SEEG	n/a	n/a	n/a	128.0	n/a	Hm	good	n/a	release TMP-sub22_pre row 40; R middle-temporal / n/a
+LF1	SEEG	n/a	n/a	n/a	128.0	n/a	LF	good	n/a	release TMP-sub22_pre row 41; L superior-frontal / n/a
+LF2	SEEG	n/a	n/a	n/a	128.0	n/a	LF	good	n/a	release TMP-sub22_pre row 42; L superior-frontal / n/a
+LF3	SEEG	n/a	n/a	n/a	128.0	n/a	LF	good	n/a	release TMP-sub22_pre row 43; L superior-frontal / n/a
+LF4	SEEG	n/a	n/a	n/a	128.0	n/a	LF	good	n/a	release TMP-sub22_pre row 44; L superior-frontal / n/a
+LF5	SEEG	n/a	n/a	n/a	128.0	n/a	LF	good	n/a	release TMP-sub22_pre row 45; L superior-frontal / n/a
+LF6	SEEG	n/a	n/a	n/a	128.0	n/a	LF	good	n/a	release TMP-sub22_pre row 46; L superior-frontal / n/a
+LF7	SEEG	n/a	n/a	n/a	128.0	n/a	LF	good	n/a	release TMP-sub22_pre row 47; L superior-frontal / n/a
+LHm3	SEEG	n/a	n/a	n/a	128.0	n/a	LHm	good	n/a	release TMP-sub22_pre row 48; L middle-temporal / n/a
+LHm4	SEEG	n/a	n/a	n/a	128.0	n/a	LHm	good	n/a	release TMP-sub22_pre row 49; L middle-temporal / n/a
+LHm5	SEEG	n/a	n/a	n/a	128.0	n/a	LHm	good	n/a	release TMP-sub22_pre row 50; L middle-temporal / n/a
+LHm6	SEEG	n/a	n/a	n/a	128.0	n/a	LHm	good	n/a	release TMP-sub22_pre row 51; L middle-temporal / n/a
+LHm7	SEEG	n/a	n/a	n/a	128.0	n/a	LHm	good	n/a	release TMP-sub22_pre row 52; L middle-temporal / n/a
+CF1	SEEG	n/a	n/a	n/a	128.0	n/a	CF	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 1; R precentral / n/a
+CF2	SEEG	n/a	n/a	n/a	128.0	n/a	CF	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 2; R precentral / n/a
+F1m3	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 3; R cingulate / n/a
+F1m4	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 4; R superior-frontal / n/a
+F1m5	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 5; R superior-frontal / n/a
+F1p2	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 6; R superior-frontal / n/a
+F1p3	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 7; R superior-frontal / n/a
+F1p4	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 8; R superior-frontal / n/a
+F1p5	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 9; R superior-frontal / n/a
+F1p6	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 10; R superior-frontal / n/a
+F1p7	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 11; R superior-frontal / n/a
+F1p8	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 12; R superior-frontal / n/a
+F2a1	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 13; R superior-frontal / n/a
+F2a2	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 14; R superior-frontal / n/a
+F2a3	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 15; R superior-frontal / n/a
+F2a4	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 16; R superior-frontal / n/a
+F2p1	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 17; R middle-frontal / n/a
+F2p2	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 18; R middle-frontal / n/a
+F2p3	SEEG	n/a	n/a	n/a	128.0	n/a	F	bad	epileptic spikes (release _pre_cut file)	release TMP-sub22_pre_cut row 19; R middle-frontal / n/a
+ENV	MISC	n/a	n/a	n/a	128.0	n/a	n/a	good	n/a	speech envelope of the 8 concatenated trials (release ENV_low-fullwave.mat, log scale), same for every subject

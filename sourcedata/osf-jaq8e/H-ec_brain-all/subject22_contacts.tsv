@@ -1,0 +1,111 @@
+Head_name	Contact_name	svreg_csv_rank	svreg	L/R	brain	brain2	mni	state_comment	Deskian-Killiany
+C6-01_C61	CF1	71	precentral R	R	precentral	n/a	[13.035,-25.144,66.533]	CUT-CF	White R
+C6-02_C62	CF2	72	precentral R	R	precentral	n/a	[15.269,-27.518,68.837]	CUT-CF	Superior frontal R
+C6-03_C63	CF3	73	postcentral R	R	postcentral	n/a	[17.449,-29.915,71.146]	n/a	White R
+C6-04_C64	CF4	74	postcentral R	R	postcentral	n/a	[19.615,-32.293,73.495]	n/a	Precentral R
+C6-05_C65	CF5	75	postcentral R	R	postcentral	n/a	[21.790,-34.686,75.865]	n/a	Precentral R
+C6-06_C66	CF6	76	postcentral R	R	postcentral	n/a	[23.964,-37.136,78.178]	n/a	N/A
+C6-07_C67	CF7	77	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+C6-08_C68	CF8	78	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+C6-09_C69	CF9	79	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+C6-10_C610	CF10	80	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+Cm-01_Cm1	Cm1	59	cingulate gyrus R	R	cingulate	n/a	[18.651,-14.884,39.710]	n/a	White R
+Cm-02_Cm2	Cm2	60	n/a	n/a	n/a	n/a	n/a	n/a	White R
+Cm-03_Cm3	Cm3	61	n/a	n/a	n/a	n/a	n/a	n/a	White R
+Cm-04_Cm4	Cm4	62	precentral R	R	precentral	n/a	[26.389,-10.577,46.490]	n/a	White R
+Cm-05_Cm5	Cm5	63	precentral R	R	precentral	n/a	[28.914,-8.893,49.051]	n/a	White R
+Cm-06_Cm6	Cm6	64	precentral R	R	precentral	n/a	[31.372,-6.991,51.719]	n/a	White R
+Cm-07_Cm7	Cm7	65	precentral R	R	precentral	n/a	[33.805,-5.054,54.418]	n/a	White R
+Cm-08_Cm8	Cm8	66	precentral R	R	precentral	n/a	[36.181,-3.069,57.178]	n/a	White R
+Cm-09_Cm9	Cm9	67	precentral R	R	precentral	n/a	[38.552,-1.140,59.994]	n/a	Caudal mid front R
+Cm-10_Cm10	Cm10	68	precentral R	R	precentral	n/a	[40.964,0.697,62.815]	BAD	Caudal mid front R
+Cm-11_Cm11	Cm11	69	n/a	n/a	n/a	n/a	n/a	BAD	N/A
+Cm-12_Cm12	Cm12	70	n/a	n/a	n/a	n/a	n/a	BAD	N/A
+F1m-01_F1m1	F1m1	1	cingulate gyrus R	R	cingulate	n/a	[3.309,13.425,27.886]	n/a	Caudal ant cing R
+F1m-02_F1m2	F1m2	2	cingulate gyrus R	R	cingulate	n/a	[5.214,15.277,30.671]	n/a	Caudal ant cing R
+F1m-03_F1m3	F1m3	3	cingulate gyrus R	R	cingulate	n/a	[6.954,17.225,33.661]	CUT-F1m	Caudal ant cing R
+F1m-04_F1m4	F1m4	4	superior frontal gyrus R	R	superior-frontal	n/a	[8.638,19.222,36.759]	CUT-F1m	Superior frontal R
+F1m-05_F1m5	F1m5	5	superior frontal gyrus R	R	superior-frontal	n/a	[10.420,21.283,39.934]	CUT-F1m	Superior frontal R
+F1m-06_F1m6	F1m6	6	superior frontal gyrus R	R	superior-frontal	n/a	[12.232,23.416,43.189]	n/a	White R
+F1m-07_F1m7	F1m7	7	superior frontal gyrus R	R	superior-frontal	n/a	[13.939,25.565,46.491]	n/a	White R
+F1m-08_F1m8	F1m8	8	superior frontal gyrus R	R	superior-frontal	n/a	[15.866,27.744,49.890]	n/a	Superior frontal R
+F1m-09_F1m9	F1m9	9	superior frontal gyrus R	R	superior-frontal	n/a	[17.765,29.902,53.306]	BAD	N/A
+F1m-10_F1m10	F1m10	10	superior frontal gyrus R	R	superior-frontal	n/a	[19.554,31.986,56.629]	BAD	N/A
+F1p-01_F1p1	F1p1	11	n/a	n/a	n/a	n/a	n/a	CUT-F1p	White R
+F1p-02_F1p2	F1p2	12	superior frontal gyrus R	R	superior-frontal	n/a	[16.449,1.126,53.111]	CUT-F1p	White R
+F1p-03_F1p3	F1p3	13	superior frontal gyrus R	R	superior-frontal	n/a	[17.385,1.763,56.954]	CUT-F1p	White R
+F1p-04_F1p4	F1p4	14	superior frontal gyrus R	R	superior-frontal	n/a	[18.266,2.386,60.766]	CUT-F1p	White R
+F1p-05_F1p5	F1p5	15	superior frontal gyrus R	R	superior-frontal	n/a	[19.138,3.003,64.557]	CUT-F1p	White R
+F1p-06_F1p6	F1p6	16	superior frontal gyrus R	R	superior-frontal	n/a	[20.021,3.634,68.406]	CUT-F1p	White R
+F1p-07_F1p7	F1p7	17	superior frontal gyrus R	R	superior-frontal	n/a	[20.941,4.322,72.446]	CUT-F1p2	Superior frontal R
+F1p-08_F1p8	F1p8	18	superior frontal gyrus R	R	superior-frontal	n/a	[21.926,5.087,76.697]	CUT-F1p2	N/A
+F1p-09_F1p9	F1p9	19	n/a	n/a	n/a	n/a	n/a	CUT-F1p2	N/A
+F1p-10_F1p10	F1p10	20	n/a	n/a	n/a	n/a	n/a	CUT-F1p2	N/A
+F2a-01_F2a1	F2a1	31	superior frontal gyrus R	R	superior-frontal	n/a	[11.571,46.022,18.304]	CUT-F2a	White R
+F2a-02_F2a2	F2a2	32	superior frontal gyrus R	R	superior-frontal	n/a	[12.581,48.939,20.420]	CUT-F2a	White R
+F2a-03_F2a3	F2a3	33	superior frontal gyrus R	R	superior-frontal	n/a	[13.693,51.873,22.553]	CUT-F2a	White R
+F2a-04_F2a4	F2a4	34	superior frontal gyrus R	R	superior-frontal	n/a	[14.987,54.906,24.739]	CUT-F2a	White R
+F2a-05_F2a7	F2a7	37	superior frontal gyrus R	R	superior-frontal	n/a	[19.168,64.301,31.372]	n/a	Rostral mid front R
+F2a-06_F2a8	F2a8	38	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+F2a-07_F2a9	F2a9	39	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+F2a-08_F2a10	F2a10	40	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+F2m-01_F2m1	F2m1	21	superior frontal gyrus R	R	superior-frontal	n/a	[13.481,33.760,32.586]	n/a	White R
+F2m-02_F2m2	F2m2	22	superior frontal gyrus R	R	superior-frontal	n/a	[15.289,36.384,35.145]	n/a	White R
+F2m-03_F2m3	F2m3	23	superior frontal gyrus R	R	superior-frontal	n/a	[17.214,39.071,37.709]	n/a	Rostral mid front R
+F2m-04_F2m4	F2m4	24	middle frontal gyrus R	R	middle-frontal	n/a	[19.246,41.797,40.302]	n/a	Superior frontal R
+F2m-05_F2m5	F2m5	25	middle frontal gyrus R	R	middle-frontal	n/a	[21.305,44.542,42.889]	n/a	Rostral mid front R
+F2m-06_F2m6	F2m6	26	middle frontal gyrus R	R	middle-frontal	n/a	[23.368,47.264,45.357]	n/a	Rostral mid front R
+F2m-07_F2m7	F2m7	27	middle frontal gyrus R	R	middle-frontal	n/a	[25.443,50.009,47.802]	n/a	N/A
+F2m-08_F2m8	F2m8	28	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+F2m-09_F2m9	F2m9	29	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+F2m-10_F2m10	F2m10	30	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+F2p-01_F2p1	F2p1	41	middle frontal gyrus R	R	middle-frontal	n/a	[35.223,27.501,29.861]	CUT-F2p	White R
+F2p-02_F2p2	F2p2	42	middle frontal gyrus R	R	middle-frontal	n/a	[37.348,28.439,33.498]	CUT-F2p	White R
+F2p-03_F2p3	F2p3	43	middle frontal gyrus R	R	middle-frontal	n/a	[39.471,29.375,37.082]	CUT-F2p	Rostral mid front R
+F2p-04_F2p4	F2p4	44	middle frontal gyrus R	R	middle-frontal	n/a	[41.604,30.259,40.588]	n/a	Rostral mid front R
+F2p-05_F2p5	F2p5	45	middle frontal gyrus R	R	middle-frontal	n/a	[43.798,31.129,44.080]	n/a	Rostral mid front R
+F2p-06_F2p6	F2p6	46	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+F2p-07_F2p7	F2p7	47	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+F2p-08_F2p8	F2p8	48	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+F3-01_F31	F3a1	49	middle frontal gyrus R	R	middle-frontal	n/a	[18.521,40.254,22.204]	n/a	White R
+F3-02_F32	F3a2	50	middle frontal gyrus R	R	middle-frontal	n/a	[21.414,42.788,23.258]	n/a	Rostral mid front R
+F3-03_F33	F3a3	51	middle frontal gyrus R	R	middle-frontal	n/a	[24.235,45.363,24.310]	n/a	Rostral mid front R
+F3-04_F34	F3a4	52	middle frontal gyrus R	R	middle-frontal	n/a	[26.980,47.972,25.342]	BAD	Rostral mid front R
+F3-05_F35	F3a5	53	middle frontal gyrus R	R	middle-frontal	n/a	[29.716,50.580,26.354]	n/a	Rostral mid front R
+F3-06_F36	F3a6	54	middle frontal gyrus R	R	middle-frontal	n/a	[32.470,53.185,27.332]	n/a	Rostral mid front R
+F3-07_F37	F3a7	55	middle frontal gyrus R	R	middle-frontal	n/a	[35.273,55.811,28.285]	n/a	Rostral mid front R
+F3-08_F38	F3a8	56	middle frontal gyrus R	R	middle-frontal	n/a	[38.075,58.430,29.157]	n/a	N/A
+F3-09_F39	F3a9	57	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+F3-10_F310	F3a10	58	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+Hm-01_Hm1	Hm1	81	middle temporal gyrus R	R	middle-temporal	n/a	[39.400,-6.359,-22.604]	n/a	White R
+Hm-02_Hm2	Hm2	82	middle temporal gyrus R	R	middle-temporal	n/a	[43.495,-5.515,-21.967]	n/a	Middle temporal R
+Hm-03_Hm3	Hm3	83	middle temporal gyrus R	R	middle-temporal	n/a	[47.416,-4.726,-21.414]	n/a	Middle temporal R
+Hm-04_Hm4	Hm4	84	middle temporal gyrus R	R	middle-temporal	n/a	[51.116,-3.986,-20.948]	n/a	Middle temporal R
+Hm-05_Hm5	Hm5	85	middle temporal gyrus R	R	middle-temporal	n/a	[54.781,-3.265,-20.524]	n/a	Middle temporal R
+Hm-06_Hm6	Hm6	86	middle temporal gyrus R	R	middle-temporal	n/a	[58.345,-2.496,-19.917]	n/a	Middle temporal R
+Hm-07_Hm7	Hm7	87	middle temporal gyrus R	R	middle-temporal	n/a	[61.754,-1.657,-19.081]	n/a	Middle temporal R
+Hm-08_Hm8	Hm8	88	n/a	n/a	n/a	n/a	n/a	n/a	Middle temporal R
+Hm-09_Hm9	Hm9	89	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+Hm-10_Hm10	Hm10	90	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+Hm-11_Hm11	Hm11	91	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+Hm-12_Hm12	Hm12	92	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+LF-01_LF1	LF1	93	superior frontal gyrus L	L	superior-frontal	n/a	[-11.055,22.886,40.524]	n/a	Superior frontal L
+LF-02_LF2	LF2	94	superior frontal gyrus L	L	superior-frontal	n/a	[-12.966,23.763,43.997]	n/a	White L
+LF-03_LF3	LF3	95	superior frontal gyrus L	L	superior-frontal	n/a	[-15.160,24.660,47.487]	n/a	White L
+LF-04_LF4	LF4	96	superior frontal gyrus L	L	superior-frontal	n/a	[-17.402,25.619,51.091]	n/a	Superior frontal L
+LF-05_LF5	LF5	97	superior frontal gyrus L	L	superior-frontal	n/a	[-19.488,26.648,54.851]	n/a	Superior frontal L
+LF-06_LF6	LF6	98	superior frontal gyrus L	L	superior-frontal	n/a	[-21.366,27.689,58.648]	n/a	Caudal mid front L
+LF-07_LF7	LF7	99	superior frontal gyrus L	L	superior-frontal	n/a	[-23.101,28.640,62.334]	n/a	N/A
+LF-08_LF8	LF8	100	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+LF-09_LF9	LF9	101	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+LF-10_LF10	LF10	102	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+LHm-01_LHm1	LHm1	103	n/a	n/a	n/a	n/a	n/a	n/a	White L
+LHm-02_LHm2	LHm2	104	n/a	n/a	n/a	n/a	n/a	n/a	White L
+LHm-03_LHm3	LHm3	105	middle temporal gyrus L	L	middle-temporal	n/a	[-45.638,-3.418,-25.547]	n/a	White L
+LHm-04_LHm4	LHm4	106	middle temporal gyrus L	L	middle-temporal	n/a	[-49.289,-1.785,-25.665]	n/a	Middle temporal L
+LHm-05_LHm5	LHm5	107	middle temporal gyrus L	L	middle-temporal	n/a	[-52.865,-0.225,-25.828]	n/a	Middle temporal L
+LHm-06_LHm6	LHm6	108	middle temporal gyrus L	L	middle-temporal	n/a	[-56.389,1.275,-25.904]	n/a	Middle temporal L
+LHm-07_LHm7	LHm7	109	middle temporal gyrus L	L	middle-temporal	n/a	[-59.672,2.640,-25.734]	n/a	N/A
+LHm-08_LHm8	LHm8	110	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+LHm-09_LHm9	LHm9	111	n/a	n/a	n/a	n/a	n/a	n/a	N/A
+LHm-10_LHm10	LHm10	112	n/a	n/a	n/a	n/a	n/a	n/a	N/A
