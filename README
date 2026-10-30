@@ -24,3 +24,11 @@ Private NEMAR copy of OSF project osf.io/jaq8e (SEEG_linear_phase_property); do 
 - Values: float32 of the release float64 (relative error <= 6e-8, code/precision_report.json). The exact release MATs are in
   `sourcedata/osf-jaq8e/` (MAT text-header creation day set to 01, data bytes identical), with the contact tables as TSV
   (H-ec_brain-new.mat also as MAT; H-ec_brain-all.mat only as one TSV per release subject index).
+
+## Review notes (Julien Gadonneix report, Oct 2026)
+
+- **Same sessions as nm000448 (count once):** 18 of the 19 participants are participants of the private NEMAR dataset nm000448
+  (TSH sEEG, natural Mandarin narrative comprehension), here preprocessed at 128 Hz. S6 check (Oct 2026): contact names and MNI
+  positions are identical for 17 participants (sub-01 = nm000448 sub-01, sub-02 = nm000448 sub-02, sub-03 = nm000448 sub-03, sub-04 = nm000448 sub-04, sub-05 = nm000448 sub-05, sub-09 = nm000448 sub-07, sub-10 = nm000448 sub-08, sub-11 = nm000448 sub-09, sub-13 = nm000448 sub-10, sub-14 = nm000448 sub-11, sub-16 = nm000448 sub-13, sub-17 = nm000448 sub-14, sub-18 = nm000448 sub-15, sub-19 = nm000448 sub-16, sub-20 = nm000448 sub-17, sub-21 = nm000448 sub-18, sub-22 = nm000448 sub-19),
+  sub-07 matches nm000448 sub-06 for 85 of 102 shared contacts; sub-08 has no match. Count these people and hours once.
+- 5 spans in 4 participants are flat on all contacts (as released).
