@@ -1,5 +1,5 @@
 {
-  "Name": "Speech envelope tracking in Heschl's gyrus and STG: preprocessed SEEG (OSF jaq8e) - private NEMAR copy, derivative",
+  "Name": "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -25,5 +25,9 @@
       "Name": "dep1024b_conv.py",
       "Description": "Per subject one BrainVision float32 run (pre + pre_cut contacts + speech envelope); release MATs in sourcedata (header day 01). Code in code/."
     }
+  ],
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326); written informed consent (Wang et al. 2025, Cortex 186:1-10, doi:10.1016/j.cortex.2025.02.015)."
   ]
 }
