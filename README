@@ -1,6 +1,6 @@
-# Speech-envelope tracking SEEG, preprocessed (OSF jaq8e) - PRIVATE NEMAR COPY, DERIVATIVE
+# Speech-envelope tracking SEEG, preprocessed (OSF jaq8e) - DERIVATIVE
 
-Private NEMAR copy of OSF project osf.io/jaq8e (SEEG_linear_phase_property); do not publish. The OSF project states the licence "CC-By Attribution 4.0 International" (CC-BY-4.0). This copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private"; then: preprocessed and epoched time series count). Publication, release or any change of visibility is not authorised for this copy.
+NEMAR BIDS release of OSF project osf.io/jaq8e (SEEG_linear_phase_property). The OSF project states the licence "CC-By Attribution 4.0 International" (CC-BY-4.0).
 
 ## Source and licence
 - OSF project "SEEG_linear_phase_property" (https://osf.io/jaq8e/): "data and code associated with the paper titled 'Linear
