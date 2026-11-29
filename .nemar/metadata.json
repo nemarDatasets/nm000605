@@ -2,19 +2,33 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG",
-  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to natural Mandarin speech, sampled at 128 Hz. Each run concatenates eight speech trials and includes contacts with and without epileptic spikes, plus the speech envelope as a miscellaneous channel. The data support analysis of speech envelope tracking responses in Heschl's gyrus and the superior temporal gyrus, including their linear phase property.",
-  "methods_description": "SEEG was recorded from patients listening to eight speech trials. The authors preprocessed the data and separated contacts with epileptic spikes from those without. The eight trials were concatenated per subject and stored as BrainVision float32 runs together with the speech envelope. The 128 Hz sampling rate is not stated in the release for the SEEG arrays; it is inferred because every array has the same number of samples as the released 128 Hz speech envelope and the eight trial durations sum to that length at 128 Hz. Contact names and coordinates come from the release contact tables (coordinate space not stated). Eighteen of the 19 participants overlap with the NEMAR dataset nm000448 (natural Mandarin narrative comprehension sEEG), so participants and hours should be counted once across the two datasets.",
+  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to natural speech, released as a BIDS version of the OSF project SEEG_linear_phase_property. Data are downsampled to 128 Hz, with 8 speech trials concatenated per participant, and include the speech envelope and contact coordinates. The recordings were used to study the linear phase property of speech envelope tracking responses in Heschl's gyrus and the superior temporal gyrus.",
+  "methods_description": "SEEG was recorded from implanted contacts while participants listened to 8 speech trials. The authors preprocessed the data at 128 Hz and concatenated the trials. Contacts with and without epileptic spikes were stored separately and are included as good and bad channels. The speech envelope is included as a MISC channel. Values were converted to float32 and written as BrainVision runs.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
-    "OSF jaq8e contributors (wenyuan)": {}
+    "OSF jaq8e contributors (wenyuan)": {},
+    "Yaoyao Wang": {},
+    "Dengchang Wu": {},
+    "Nai Ding": {},
+    "Jiajie Zou": {
+      "orcid": "0009-0009-9054-117X"
+    },
+    "Yuhan Lu": {
+      "orcid": "0000-0003-2684-1484"
+    },
+    "Yuehui Ma": {
+      "orcid": "0009-0008-6666-5191"
+    },
+    "Xing Zhang": {},
+    "Wenyuan Yu": {
+      "orcid": "0000-0002-6204-8136"
+    },
+    "Kang Wang": {}
   },
   "keywords": [
     {
       "term": "stereo-EEG"
-    },
-    {
-      "term": "SEEG"
     },
     {
       "term": "speech envelope tracking"
@@ -29,9 +43,7 @@
       "term": "auditory cortex"
     },
     {
-      "term": "Speech Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
+      "term": "speech perception"
     }
   ],
   "related_identifiers": [
@@ -71,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5a45f14ed7807b161a9f9893f94b4a09d6a1bffc7a9fa35453a121f5cab76f17"
+  "source_hash": "d72dea0f96583b5ae468541ada5c7c899c4a34cea1bf351bf747baae644ad7b7"
 }
