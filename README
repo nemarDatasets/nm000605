@@ -2,6 +2,11 @@
 
 NEMAR BIDS release of OSF project osf.io/jaq8e (SEEG_linear_phase_property). The OSF project states the licence "CC-By Attribution 4.0 International" (CC-BY-4.0).
 
+
+## Citation and contact
+
+Yaoyao Wang, Dengchang Wu, Nai Ding, Jiajie Zou, Yuhan Lu, Yuehui Ma, Xing Zhang, Wenyuan Yu, Kang Wang. "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG". https://osf.io/jaq8e/. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and licence
 - OSF project "SEEG_linear_phase_property" (https://osf.io/jaq8e/): "data and code associated with the paper titled 'Linear
   phase property of speech envelope tracking response in Heschl's gyrus and superior temporal gyrus' (accepted in Cortex)".
@@ -36,3 +41,12 @@ NEMAR BIDS release of OSF project osf.io/jaq8e (SEEG_linear_phase_property). The
 ## Ethics
 
 Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326); written informed consent (Wang et al. 2025, Cortex 186:1-10, doi:10.1016/j.cortex.2025.02.015).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326); written informed consent (Wang et al. 2025, Cortex 186:1-10, doi:10.1016/j.cortex.2025.02.015)..
+
+## At a glance
+
+- 19 participant(s); task(s): speech (conversion is signal-identical; details in Conversion below).
