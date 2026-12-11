@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative"
+}
