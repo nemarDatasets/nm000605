@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG",
-  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to speech, used to study speech envelope tracking in Heschl's gyrus and the superior temporal gyrus. Each participant has one run of eight concatenated speech trials at 128 Hz, with the speech envelope included as a channel. Contacts with and without epileptic spikes are separated, and contact names and coordinates are provided where available. This is a BIDS conversion of the authors' OSF release.",
-  "methods_description": "SEEG was recorded from patients during natural speech listening and preprocessed by the authors at 128 Hz. Eight speech trials were concatenated per subject. Contacts with epileptic spikes were stored separately from those without. Data were converted to BrainVision float32 format, with the speech envelope added as a MISC channel.",
+  "description": "Stereo-EEG recordings from 19 epilepsy patients listening to speech, preprocessed at 128 Hz by the original authors. Eight speech trials are concatenated per participant, and the speech envelope is included as a channel. Contacts with and without epileptic spikes are separated, and contact coordinates are provided where available. The data support analysis of speech envelope tracking responses in Heschl's gyrus and the superior temporal gyrus. Note: 18 of the 19 participants overlap with the sessions of NEMAR dataset nm000448 (natural Mandarin narrative comprehension sEEG), here preprocessed at 128 Hz.",
+  "methods_description": "Stereo-EEG was recorded from patients with implanted depth electrodes during speech listening. The authors preprocessed the signals and downsampled them to 128 Hz. Eight speech trials were concatenated per subject. Contacts with epileptic spikes were stored separately from those without. The data were converted to BIDS in BrainVision float32 format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -43,9 +43,6 @@
       "term": "auditory cortex"
     },
     {
-      "term": "speech perception"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
@@ -78,6 +75,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -88,5 +86,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f2bd95e28759cef0b8f1233eee58b3f03bf5cf17e6b5dfe4b361afa7b46c328d"
+  "source_hash": "9dc9a89a4aee0734098226a75634d411d08a4c233428f30e357a93b3ff66edd1"
 }
