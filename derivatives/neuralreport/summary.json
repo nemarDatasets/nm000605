@@ -1,5 +1,7 @@
 {
   "dataset_name": "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG",
   "n_subjects": 19,
-  "n_recordings": 19
+  "n_recordings": 19,
+  "dataset_title": "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG",
+  "recording_hours": 25.175
 }

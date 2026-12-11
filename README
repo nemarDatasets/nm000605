@@ -5,7 +5,7 @@ NEMAR BIDS release of OSF project osf.io/jaq8e (SEEG_linear_phase_property). The
 
 ## Citation and contact
 
-Yaoyao Wang, Dengchang Wu, Nai Ding, Jiajie Zou, Yuhan Lu, Yuehui Ma, Xing Zhang, Wenyuan Yu, Kang Wang. "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG". https://osf.io/jaq8e/. This deposit is a signal-identical BIDS conversion of that release.
+Yaoyao Wang, Dengchang Wu, Nai Ding, Jiajie Zou, Yuhan Lu, Yuehui Ma, Xing Zhang, Wenyuan Yu, Kang Wang. "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG". https://osf.io/jaq8e/. This deposit is a preserving BIDS structure BIDS conversion of that release.
 
 ## Source and licence
 - OSF project "SEEG_linear_phase_property" (https://osf.io/jaq8e/): "data and code associated with the paper titled 'Linear
@@ -49,4 +49,4 @@ Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang 
 
 ## At a glance
 
-- 19 participant(s); task(s): speech (conversion is signal-identical).
+- 19 participant(s); task(s): speech (conversion is preserving BIDS structure).
