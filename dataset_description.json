@@ -1,5 +1,5 @@
 {
-  "Name": "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG",
+  "Name": "SEEG_linear_phase_property",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
