@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "SEEG_linear_phase_property",
-  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to natural speech, released to study the linear phase property of speech envelope tracking responses in Heschl's gyrus and the superior temporal gyrus. Each participant has one run of eight concatenated speech trials at 128 Hz, with contacts with and without epileptic spikes kept separate, plus the speech envelope as a miscellaneous channel. The BIDS conversion preserves the structure of the original OSF release.",
-  "methods_description": "SEEG was recorded from patients with implanted depth electrodes during eight speech trials. The authors preprocessed the data and downsampled it to 128 Hz. The trials were concatenated per subject, and contacts with epileptic spikes were stored separately from those without. The speech envelope is included as a MISC channel.",
+  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to speech, released to study the linear phase property of speech envelope tracking responses in Heschl's gyrus and superior temporal gyrus. Data were downsampled to 128 Hz, with eight speech trials concatenated per subject and the speech envelope included as a channel. Within each run, contacts without epileptic spikes are followed by contacts with epileptic spikes (marked as bad in channels.tsv), and contact names and coordinates are provided. This is a BIDS conversion of the OSF release.",
+  "methods_description": "SEEG was recorded from patients while they listened to eight speech trials. The authors preprocessed the data to 128 Hz and concatenated the trials. Each subject is stored as a single BrainVision float32 run containing contacts without spikes, contacts with spikes, and the speech envelope as a MISC channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,10 +31,13 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "SEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "speech envelope tracking"
+    },
+    {
+      "term": "speech perception"
     },
     {
       "term": "Heschl's gyrus"
@@ -43,12 +46,19 @@
       "term": "superior temporal gyrus"
     },
     {
-      "term": "speech perception"
+      "term": "Auditory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     },
     {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013064"
     }
   ],
   "related_identifiers": [
@@ -89,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "60044018648540f8b344ab62dd2efb87b7883e027cadb4516559802affa61f2e"
+  "source_hash": "eedd97e4a7545f5f0301a9c23e01d964e1b59bbe56e1e1d7c060f815b6f43e03"
 }
