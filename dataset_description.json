@@ -31,11 +31,11 @@
       "Description": "Preprocessed SEEG at 128 Hz, 8 speech trials concatenated; contacts with/without epileptic spikes in separate files."
     },
     {
-      "Name": "dep1024b_conv.py",
+      "Name": "convert_bids.py",
       "Description": "Per subject one BrainVision float32 run (pre + pre_cut contacts + speech envelope); release MATs in sourcedata (header day 01). Code in code/."
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326); written informed consent (Wang et al. 2025, Cortex 186:1-10, doi:10.1016/j.cortex.2025.02.015)."
   ]

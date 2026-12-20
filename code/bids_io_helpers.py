@@ -1,8 +1,6 @@
-"""Shared helpers for batch-3 W3 Dryad conversions (run inside Voyager Jobs)."""
+"""BIDS file-writing helpers used by convert_bids.py (no paths are hardcoded here)."""
 import csv, hashlib, json, os, re
 import numpy as np
-
-R = os.environ.get("R", "<WORK_DIR>")
 
 
 def wtsv(p, header, rows):
@@ -37,7 +35,7 @@ def write_vhdr(path_noext, nch, sfreq, names, units, fmt="IEEE_FLOAT_32", resolu
     """Write <stem>.vhdr + <stem>.vmrk for an existing <stem>.eeg (MULTIPLEXED). markers: list of (type, desc, sample0, dur_samples)."""
     stem = os.path.basename(path_noext)
     res = resolutions or [1.0] * nch
-    L = ["Brain Vision Data Exchange Header File Version 1.0", f"; {comment}" if comment else "; written by b3w3 converter", "",
+    L = ["Brain Vision Data Exchange Header File Version 1.0", f"; {comment}" if comment else "; written by convert_bids.py", "",
          "[Common Infos]", "Codepage=UTF-8", f"DataFile={stem}.eeg", f"MarkerFile={stem}.vmrk",
          "DataFormat=BINARY", "DataOrientation=MULTIPLEXED", f"NumberOfChannels={nch}",
          f"SamplingInterval={1e6 / sfreq!r}", "", "[Binary Infos]", f"BinaryFormat={fmt}", "", "[Channel Infos]"]
