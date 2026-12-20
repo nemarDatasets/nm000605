@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG",
-  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients who listened to natural speech, with a focus on envelope tracking responses in Heschl's gyrus and the superior temporal gyrus. Each participant's run concatenates eight speech trials, resampled at 128 Hz, with contacts with and without epileptic spikes kept separate and the speech envelope included as a channel. The data are a BIDS conversion of the OSF release accompanying a Cortex paper on the linear phase property of speech envelope tracking. Note: most of these participants also took part in another recording dataset of the same sessions (here preprocessed at 128 Hz), so participants and hours should be counted once across the two.",
-  "methods_description": "Intracranial SEEG was recorded during listening to eight speech trials. The authors preprocessed the data at 128 Hz and concatenated the trials. Contacts with epileptic spikes were separated from those without. Data were converted to BrainVision float32 files with contact names and coordinates, plus the speech envelope as a MISC channel.",
+  "title": "SEEG_linear_phase_property",
+  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients who listened to speech, used to study the linear phase property of speech envelope tracking responses in Heschl's gyrus and the superior temporal gyrus. Data were preprocessed by the original authors at 128 Hz, with 8 speech trials concatenated per participant in a single run. Contacts without epileptic spikes (status good) are followed by contacts with epileptic spikes (status bad), and the speech envelope is included as a MISC channel. This is a BIDS conversion of the OSF release.",
+  "methods_description": "SEEG was recorded from patients listening to 8 speech trials. The authors preprocessed the signals and downsampled them to 128 Hz. Trials were concatenated per subject. Each subject has one run containing contacts without epileptic spikes (status good) followed by contacts with epileptic spikes (status bad), plus the speech envelope as a MISC channel. Contact names and coordinates were taken from the release.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,6 +31,15 @@
       "term": "stereo-EEG"
     },
     {
+      "term": "SEEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
       "term": "speech envelope tracking"
     },
     {
@@ -40,22 +49,12 @@
       "term": "superior temporal gyrus"
     },
     {
-      "term": "Auditory Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
-    },
-    {
-      "term": "intracranial EEG"
+      "term": "auditory cortex"
     },
     {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "Speech Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013066"
     }
   ],
   "related_identifiers": [
@@ -96,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "fd09e7a938459ca3699a444a580e4852668831dacb5010c97cc95bcba2acabc2"
+  "source_hash": "3633af3d38beafab439bd8314783689b0285b583df684d55c33bd29ab0c4a6cb"
 }
