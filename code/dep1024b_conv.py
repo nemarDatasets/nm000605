@@ -14,7 +14,7 @@ import glob, hashlib, json, os, re, shutil, sys, zipfile
 import numpy as np
 import scipy.io as sio
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005"
+R = "<WORK_DIR>"
 W = f"{R}/work/dep1024b"
 sys.path.insert(0, f"{R}/harness")
 from b3w3_common import wjson, wtsv, write_vhdr, scrub_mat_header, add_electrodes_na, sha256_file  # noqa: E402

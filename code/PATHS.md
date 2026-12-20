@@ -4,6 +4,6 @@ The conversion scripts were run on Voyager (SDSC) inside Kubernetes Jobs and kee
 
 | file | line | path as written | what it is / what to use |
 |---|---|---|---|
-| `code/b3w3_common.py` | 5 | `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
-| `code/dep1024b_conv.py` | 17 | `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
+| `code/b3w3_common.py` | 5 | `<WORK_DIR>` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
+| `code/dep1024b_conv.py` | 17 | `<WORK_DIR>` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
 | `code/dep1024b_conv.py` | 18 | `/work/dep1024b` | scratch directory inside the Kubernetes Job (emptyDir); any temporary directory works |
