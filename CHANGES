@@ -1,3 +1,7 @@
+1.0.3	2026-12-22
+  - Aligned .nemar/metadata.json authors with dataset_description.json Authors and updated derivatives/neuralreport/ title to SEEG_linear_phase_property.
+  - Documented general cohort scope and release-history exclusion in README; bumped Version to 1.0.3.
+
 1.0.2	2026-12-20
   - Removed the participant-level overlap notes and the cross-dataset accession from README; no participant mapping to any other dataset is given.
   - Renamed the conversion script to code/convert_bids.py and its helper to code/bids_io_helpers.py; removed the other-dataset conversion branches and local paths from code/.

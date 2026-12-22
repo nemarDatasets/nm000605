@@ -1,7 +1,7 @@
 {
-  "dataset_name": "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG",
+  "dataset_name": "SEEG_linear_phase_property",
   "n_subjects": 19,
   "n_recordings": 19,
-  "dataset_title": "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG",
+  "dataset_title": "SEEG_linear_phase_property",
   "recording_hours": 25.175
 }

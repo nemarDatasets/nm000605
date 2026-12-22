@@ -74,6 +74,11 @@ sub-01 ... sub-22                one folder per participant (19 folders; subject
 derivatives/neuralreport/        NeuralReport QC summary (report.html, summary.json, README.md, dataset_description.json)
 ```
 
+## Cohort and release history notes
+
+- Cohort scope: published studies from the same research group may involve overlapping clinical SEEG cohorts; this release preserves only the participant numbering (`sub-01`..`sub-22`, 19 subjects) and structure of the OSF `jaq8e` project without any cross-dataset participant mappings or external accession links.
+- Release history: this repository has no Git tags or GitHub releases. Pre-curation commits remain only in git history (without rewriting repository history) and are excluded from the published dataset snapshot, which ships solely from the current `main` tree.
+
 ## At a glance
 
 - 19 participant(s); task(s): speech (conversion preserves the release structure).
