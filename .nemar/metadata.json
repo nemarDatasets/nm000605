@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "SEEG_linear_phase_property",
-  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to speech, released to study the linear phase property of speech envelope tracking responses in Heschl's gyrus and superior temporal gyrus. Data were downsampled to 128 Hz, with eight speech trials concatenated per subject and the speech envelope included as a channel. Within each run, contacts without epileptic spikes are followed by contacts with epileptic spikes (marked as bad in channels.tsv), and contact names and coordinates are provided. This is a BIDS conversion of the OSF release.",
-  "methods_description": "SEEG was recorded from patients while they listened to eight speech trials. The authors preprocessed the data to 128 Hz and concatenated the trials. Each subject is stored as a single BrainVision float32 run containing contacts without spikes, contacts with spikes, and the speech envelope as a MISC channel.",
+  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 clinical participants listening to continuous speech, converted to BIDS from the OSF project jaq8e. Data are sampled at 128 Hz, with 8 speech trials concatenated per subject, and include the speech envelope as a channel. Contacts with and without epileptic spikes are marked, and contact locations cover Heschl's gyrus and the superior temporal gyrus. The dataset supports analysis of the linear phase property of speech envelope tracking responses.",
+  "methods_description": "Clinical SEEG was recorded while participants listened to 8 speech trials. The authors preprocessed the signals and downsampled them to 128 Hz. Per subject, trials were concatenated into one run, written as BrainVision float32 with contacts that have epileptic spikes marked as bad and the speech envelope included as a MISC channel. Written informed consent was obtained and ethics approval was granted by Zhejiang University's First Affiliated Hospital.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,9 +36,6 @@
       "term": "speech envelope tracking"
     },
     {
-      "term": "speech perception"
-    },
-    {
       "term": "Heschl's gyrus"
     },
     {
@@ -50,14 +47,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
       "term": "Speech Perception",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013064"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
     }
   ],
   "related_identifiers": [
@@ -98,5 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "eedd97e4a7545f5f0301a9c23e01d964e1b59bbe56e1e1d7c060f815b6f43e03"
+  "source_hash": "1014f72baa4091d025f95581392efadebfb8716181b57426e7abd61e02d9c1ba"
 }
