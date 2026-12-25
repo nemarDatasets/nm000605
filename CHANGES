@@ -1,4 +1,5 @@
 1.0.3	2026-12-22
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Aligned .nemar/metadata.json authors with dataset_description.json Authors and updated derivatives/neuralreport/ title to SEEG_linear_phase_property.
   - Documented general cohort scope and release-history exclusion in README; bumped Version to 1.0.3.
 
