@@ -191,8 +191,8 @@ def jaq():
              [[s_(cell[r_, c_]) for c_ in range(cell.shape[1])] for r_ in range(cell.shape[0])])
     for f in ("README_for_PreprocessedSEEG.txt", "README_for_Analysis.txt"):
         shutil.copyfile(f"{SRC}/{f}", os.path.join(SD, f))
-    wtsv(os.path.join(OUT, "participants.tsv"), ["participant_id", "release_id"], [[s, f"sub{int(s[4:])}"] for s in subs])
-    wjson(os.path.join(OUT, "participants.json"), {"release_id": {"Description": "subject number in the release file names (TMP-sub<i>_pre.mat); H-ec table subject 's<i>'"}})
+    wtsv(os.path.join(OUT, "participants.tsv"), ["participant_id"], [[s] for s in subs])
+    wjson(os.path.join(OUT, "participants.json"), {"participant_id": {"Description": "Unique participant identifier matching the BIDS sub-* directory."}})
     hrs = sum(r["dur_s"] for r in recs) / 3600
     open(os.path.join(OUT, ".bidsignore"), "w").write("code/\n")
     return recs, subs, hrs, all(all(v for k_, v in q.items() if k_.startswith("mat_identical")) for q in QC.values()), dict(qc=QC)

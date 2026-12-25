@@ -1,18 +1,21 @@
 # SEEG_linear_phase_property
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this NEMAR copy: `sourcedata/` was removed on 2026-12-25. They remain available from the OSF project (https://osf.io/jaq8e/).
 
 NEMAR BIDS release of OSF project osf.io/jaq8e (SEEG_linear_phase_property). The OSF project states the licence "CC-By Attribution 4.0 International" (CC-BY-4.0).
 
 
 ## Citation and contact
 
-Yaoyao Wang, Dengchang Wu, Nai Ding, Jiajie Zou, Yuhan Lu, Yuehui Ma, Xing Zhang, Wenyuan Yu, Kang Wang. "Speech envelope tracking in Heschl's gyrus and superior temporal gyrus stereo-EEG". https://osf.io/jaq8e/. This deposit is a BIDS conversion of that release that preserves its structure.
+Data: Yaoyao Wang, Dengchang Wu, Nai Ding, Jiajie Zou, Yuhan Lu, Yuehui Ma, Xing Zhang, Wenyuan Yu, Kang Wang. "SEEG_linear_phase_property". OSF, https://osf.io/jaq8e/, doi:10.17605/OSF.IO/JAQ8E.
 
-## Source and licence
+Paper: "Linear phase property of speech envelope tracking response in Heschl's gyrus and superior temporal gyrus", Cortex 186:1-10 (2025), doi:10.1016/j.cortex.2025.02.015.
+
+## Source
 - OSF project "SEEG_linear_phase_property" (https://osf.io/jaq8e/): "data and code associated with the paper titled 'Linear
   phase property of speech envelope tracking response in Heschl's gyrus and superior temporal gyrus' (accepted in Cortex)".
-  Licence on the OSF project: "CC-By Attribution 4.0 International".
+  Licence on the OSF project: "CC-By Attribution 4.0 International". DOI: 10.17605/OSF.IO/JAQ8E. OSF projects carry no
+  version number; `SourceDatasets` gives the project's last-modified date, 2025-03-11.
 - Release README: "TMP-subj[i]_pre.mat: SEEG signal of contacts without epileptic spikes for subject i";
   "TMP-subj[i]_pre_cut.mat: SEEG signal of contacts with epileptic spikes for subject i. Note: Not all subjects have epileptic
   spikes"; "ENV_low_fullwave.mat: Concatenated envelope of 8 trials"; "H-ec_brain-new.mat: Information about all contacts".
@@ -28,35 +31,20 @@ Yaoyao Wang, Dengchang Wu, Nai Ding, Jiajie Zou, Yuhan Lu, Yuehui Ma, Xing Zhang
   Channels: contacts of `_pre` (status good) followed by contacts of `_pre_cut` (status bad, "epileptic spikes"), then `ENV`
   (MISC) = the released speech envelope (same stimulus for every subject). Names and coordinates come from H-ec_brain-new.mat
   for all 19 subjects (its rows match the data rows for every subject). Coordinates are as released (space not stated).
-- Values: float32 of the release float64 (relative error <= 6e-8, code/precision_report.json). The release MATs are in
-  `sourcedata/osf-jaq8e/` (MAT text-header creation day set to 01, data bytes identical).
+- Values: float32 of the release float64 (relative error <= 6e-8, code/precision_report.json).
 - Flat (constant) spans: some spans are flat on all contacts, as released.
 
-## Sourcedata
+## Not included
 
-`sourcedata/osf-jaq8e/` holds 58 files, copied from the OSF release. Files are grouped below by role.
-
-| files | count | what they are |
-|---|---|---|
-| `TMP-sub<i>_pre.mat`, `TMP-sub<i>_pre_cut.mat` | 29 | per release subject: SEEG signal of contacts without (`_pre`) and with (`_pre_cut`) epileptic spikes, MATLAB (float64). Not all subjects have a `_pre_cut` file. |
-| `ENV_low-fullwave.mat` | 1 | concatenated speech envelope of the 8 trials (`fs` = 128) |
-| `ENV_low-fullwave-trials.mat` | 1 | speech envelope of each trial |
-| `ENV_duration.mat`, `ENV_duration.json` | 2 | duration of each of the 8 trials (seconds); the JSON is the same values with a description |
-| `bad-contacts.mat`, `bad-contacts_bd_set.json` | 2 | electrode shafts with epileptic spikes per release subject index; the JSON is the same values with a description |
-| `H-ec_brain-new.mat`, `H-ec_brain-new_contacts.tsv` | 2 | contact table of all subjects (subject, electrode, hemisphere, region, sub-region, coordinates, spike flag); MAT as released, TSV as converted |
-| `H-ec_brain-all/subject<NN>_contacts.tsv` | 19 | the full per-subject contact table from the release, one TSV per release subject index (19 files) |
-| `README_for_Analysis.txt`, `README_for_PreprocessedSEEG.txt` | 2 | the authors' release notes, copied unchanged |
-
-The MAT header creation day was set to 01 (`[day->01]`); data bytes are identical to the release.
+From the OSF project, the `PreprocessedSEEG` signals, speech envelope, trial durations and contact table were converted. The
+release MAT files, the authors' `Analysis` and `Materials` folders (analysis code, figure data, stimulus-playing script) and
+the two release README files are not included here; obtain them from the OSF project.
 
 ## Ethics
 
-Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326); written informed consent (Wang et al. 2025, Cortex 186:1-10, doi:10.1016/j.cortex.2025.02.015).
-
-## Licence and ethics status (2026-12-02)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326); written informed consent (Wang et al. 2025, Cortex 186:1-10, doi:10.1016/j.cortex.2025.02.015).
+The OSF project carries no ethics statement. The associated paper (doi:10.1016/j.cortex.2025.02.015) could not be read in full
+while preparing this version, so no approval is quoted here and `EthicsApprovals` is left out of dataset_description.json.
+Please consult the paper for its ethics and consent statement.
 
 ## Directory layout
 
@@ -69,7 +57,6 @@ participants.tsv, participants.json
 task-speech_events.json          column descriptions for events.tsv
 .bidsignore, .gitignore, .gitattributes, .github/, .nemar/   repository and NEMAR platform files
 code/                            conversion script, helpers and QC reports (see code/README.md)
-sourcedata/osf-jaq8e/           58 files from the OSF release (see Sourcedata)
 sub-01 ... sub-22                one folder per participant (19 folders; subjects 6, 12 and 15 absent)
                                  sub-NN/ieeg/: _ieeg.eeg/.vhdr/.vmrk/.json, _channels.tsv, _events.tsv,
                                  _space-Other_electrodes.tsv/.json, _space-Other_coordsystem.json

@@ -1,3 +1,10 @@
+1.0.4	2026-12-25
+  - README, dataset_description.json and code/README.md no longer describe sourcedata/ as shipped; the source files are available from the OSF project.
+  - Removed the release_id column from participants.tsv; participants.json now documents participant_id.
+  - SourceDatasets: added the OSF DOI and replaced Version "1" with the OSF last-modified date (OSF projects carry no version number).
+  - Removed EthicsApprovals because the wording could not be confirmed against the associated paper; the README Ethics section says so.
+  - Corrected the paper title in the README citation; described the trial column in task-speech_events.json.
+
 1.0.3	2026-12-22
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Aligned .nemar/metadata.json authors with dataset_description.json Authors and updated derivatives/neuralreport/ title to SEEG_linear_phase_property.

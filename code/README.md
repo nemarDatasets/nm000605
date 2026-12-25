@@ -7,3 +7,5 @@
 `README`, `CHANGES`, `LICENSE` and `dataset_description.json` are not written by the converter; they are maintained by hand in the dataset root.
 
 Third-party Python packages imported (not shipped): `h5py`, `mne`, `numpy`, `scipy`. Every other import resolves to the Python standard library or to a file in this `code/` folder.
+
+The converter also writes a `sourcedata/` folder with copies of the release files. That folder is not part of this NEMAR copy.

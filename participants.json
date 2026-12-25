@@ -1,5 +1,5 @@
 {
-  "release_id": {
-    "Description": "subject number in the release file names (TMP-sub<i>_pre.mat); H-ec table subject 's<i>'"
+  "participant_id": {
+    "Description": "Unique participant identifier matching the BIDS sub-* directory."
   }
 }

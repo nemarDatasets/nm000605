@@ -12,5 +12,8 @@
   "trial_type": {
     "LongName": "Event category",
     "Description": "Primary categorisation of each event: the name or label of the event as stored in the source marker or annotation."
+  },
+  "trial": {
+    "Description": "Index (1-8) of the speech trial within the concatenated run"
   }
 }
