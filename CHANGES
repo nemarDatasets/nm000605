@@ -13,7 +13,7 @@
 1.0.2	2026-12-20
   - Removed the participant-level overlap notes and the cross-dataset accession from README; no participant mapping to any other dataset is given.
   - Renamed the conversion script to code/convert_bids.py and its helper to code/bids_io_helpers.py; removed the other-dataset conversion branches and local paths from code/.
-  - README now documents all 58 files in sourcedata/osf-jaq8e/ and the repository layout.
+  - README documented the 58 source files shipped at that version, and the repository layout.
   - Added the official CC-BY-4.0 LICENSE file.
 1.0.1	2026-12-11
   - Curated BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
