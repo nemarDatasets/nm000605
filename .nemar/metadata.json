@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SEEG_linear_phase_property",
-  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to speech, converted to BIDS from an OSF project. Each run concatenates eight speech trials sampled at 128 Hz and includes the speech envelope as a channel. Contacts with and without epileptic spikes are marked separately. The data support the study of linear phase properties of speech envelope tracking in Heschl's gyrus and the superior temporal gyrus.",
-  "methods_description": "Authors' preprocessed SEEG signals at 128 Hz, with 8 speech trials concatenated per subject. Contacts without epileptic spikes are listed as good and those with spikes as bad. The speech envelope is included as a MISC channel. Data were converted to BIDS BrainVision float32 files.",
+  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients who listened to speech, released as a BIDS conversion of the OSF project associated with a study of the linear phase property of speech envelope tracking responses in Heschl's gyrus and superior temporal gyrus. Each run concatenates 8 speech trials sampled at 128 Hz and includes the speech envelope as a channel. Contacts with and without epileptic spikes are flagged in the channel table.",
+  "methods_description": "Authors' preprocessed SEEG downsampled to 128 Hz, with 8 speech trials concatenated per subject. Contacts without epileptic spikes and contacts with epileptic spikes were stored separately in the release and merged here, together with the speech envelope, into one BrainVision float32 run per subject.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,6 +40,9 @@
     },
     {
       "term": "auditory cortex"
+    },
+    {
+      "term": "intracranial EEG"
     },
     {
       "term": "Epilepsy",
@@ -88,5 +91,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2cf2657df9cedae3dfda949e60c35e264a70c561ba2321f01f0f8464c9557cfa"
+  "source_hash": "18eb9136ee1f4db6ccff68160871a9f0ceee36015b26389279cfd78228d65133"
 }
