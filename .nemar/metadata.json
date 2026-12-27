@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SEEG_linear_phase_property: Preprocessed intracranial SEEG recordings of speech envelope tracking in Heschl's gyrus and superior temporal gyrus",
-  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients who listened to speech, used to study the linear phase property of speech envelope tracking responses in Heschl's gyrus and the superior temporal gyrus. Data are downsampled to 128 Hz, with 8 concatenated speech trials per participant and the speech envelope included as a channel. Contacts with and without epileptic spikes are marked separately. This is a BIDS conversion of the OSF project accompanying the Cortex (2025) article.",
-  "methods_description": "Clinical SEEG was recorded while participants listened to 8 speech trials. The authors preprocessed the signals at 128 Hz and concatenated the trials. Each subject was converted to a single BrainVision float32 run containing good contacts, contacts with epileptic spikes, and the speech envelope channel.",
+  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to speech, used to study the speech envelope tracking response in Heschl's gyrus and superior temporal gyrus. Each run concatenates 8 speech trials, resampled to 128 Hz, and includes the speech envelope as a channel. Contacts with and without epileptic spikes are flagged, and contact coordinates are provided. It is a BIDS conversion of the OSF project accompanying the Cortex 2025 paper on the linear phase property of the tracking response.",
+  "methods_description": "Intracranial SEEG was recorded from patients while they listened to 8 speech trials. The authors preprocessed the signals to 128 Hz. Contacts with epileptic spikes were separated from those without. Data were converted to BrainVision float32 format with the speech envelope as an additional channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,7 +27,7 @@
   },
   "keywords": [
     {
-      "term": "stereo-EEG"
+      "term": "SEEG"
     },
     {
       "term": "intracranial EEG"
@@ -47,7 +47,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     },
     {
-      "term": "phase"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -91,5 +93,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "38191e7c4383bd9ec6793402bed0cd6c220938ee2de36c97614e1ed00e5955df"
+  "source_hash": "61df539d2852eeafe0515dccc097569f10ebdd1d510861c30adef14c35f8f664"
 }
