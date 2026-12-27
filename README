@@ -7,7 +7,7 @@ NEMAR BIDS release of OSF project osf.io/jaq8e (SEEG_linear_phase_property). The
 
 ## Citation and contact
 
-Data: Yaoyao Wang, Dengchang Wu, Nai Ding, Jiajie Zou, Yuhan Lu, Yuehui Ma, Xing Zhang, Wenyuan Yu, Kang Wang. "SEEG_linear_phase_property". OSF, https://osf.io/jaq8e/, doi:10.17605/OSF.IO/JAQ8E.
+Data: Yaoyao Wang, Dengchang Wu, Nai Ding, Jiajie Zou, Yuhan Lu, Yuehui Ma, Xing Zhang, Wenyuan Yu, Kang Wang. "SEEG_linear_phase_property". OSF, https://osf.io/jaq8e/, doi:10.17605/OSF.IO/JAQ8E. Note: The OSF registry entry lists the single uploader/first author (Yaoyao Wang); `dataset_description.json` `Authors` credits all nine authors of the associated *Cortex* 186:1–10 (2025) paper (`doi:10.1016/j.cortex.2025.02.015`).
 
 Paper: "Linear phase property of speech envelope tracking response in Heschl's gyrus and superior temporal gyrus", Cortex 186:1-10 (2025), doi:10.1016/j.cortex.2025.02.015.
 
@@ -26,7 +26,7 @@ Paper: "Linear phase property of speech envelope tracking response in Heschl's g
 - Sampling rate: 128 Hz. The release does not state it for the SEEG arrays. Every array has exactly as many samples as the released
   speech envelope (`fs` = 128 in ENV_low-fullwave.mat), and the 8 trial durations in ENV_duration.mat sum to that length at
   128 Hz, so the runs are written at 128 Hz.
-- Channels per run (`channels.tsv`, including the `ENV` channel): 72 to 177; 2,553 channel rows across the 19 runs.
+- Channels per run (`channels.tsv`, including the `ENV` channel): 72 to 177; 2,553 channel rows across the 19 runs (exact counts: 72, 75, 105, 112, 116, 119, 121, 125, 127, 133, 140, 146, 154, 155, 157, 168, 175, 176, 177 — matching `derivatives/neuralreport/summary.json`).
 - Each run = the 8 speech trials concatenated by the authors (discontinuous at trial boundaries; `events.tsv` gives the trials).
   Channels: contacts of `_pre` (status good) followed by contacts of `_pre_cut` (status bad, "epileptic spikes"), then `ENV`
   (MISC) = the released speech envelope (same stimulus for every subject). Names and coordinates come from H-ec_brain-new.mat

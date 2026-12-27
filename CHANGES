@@ -1,3 +1,7 @@
+1.0.6	2026-12-27
+  - Listed all 19 exact per-run channel counts (72 to 177; 2,553 rows total) in README to match *_channels.tsv and derivatives/neuralreport/summary.json.
+  - Clarified in README Citation and contact that the OSF entry lists the single uploader (Yaoyao Wang) while Authors credits all nine authors of the companion Cortex 2025 paper (doi:10.1016/j.cortex.2025.02.015).
+
 1.0.5	2026-12-27
   - Added verified verbatim ethics approval and consent quote from Cortex 186:1-10 (2025), doi:10.1016/j.cortex.2025.02.015 (Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University, Ref. 2017-326) to dataset_description.json EthicsApprovals and README Ethics section.
   - Restored all 38 flattened /annex/objects/ pointers to mode-120000 git-annex symlinks and regenerated regular-Git derivatives/neuralreport/ (qc_passed=True, 19/19 sEEG recordings).

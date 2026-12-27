@@ -36,7 +36,7 @@
       "Description": "Per subject one BrainVision float32 run (pre + pre_cut contacts + speech envelope). Code in code/."
     }
   ],
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "EthicsApprovals": [
     "The written informed consent was provided by all participants. The study was approved by the Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326)."
   ]
