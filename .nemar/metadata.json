@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SEEG_linear_phase_property: Preprocessed intracranial SEEG recordings of speech envelope tracking in Heschl's gyrus and superior temporal gyrus",
-  "description": "Preprocessed stereo-electroencephalography (SEEG) recordings from 19 clinical participants who listened to speech, released as a BIDS conversion of the OSF project associated with a study of speech envelope tracking. The data support analysis of the linear phase property of envelope-tracking responses in Heschl's gyrus and the superior temporal gyrus. Each run concatenates eight speech trials sampled at 128 Hz, with contact coordinates and the speech envelope included.",
-  "methods_description": "SEEG was recorded from clinical patients during presentation of eight speech trials. The authors preprocessed the signals to 128 Hz, with contacts with and without epileptic spikes stored separately. Trials were concatenated, and the speech envelope was added as a MISC channel. The data were converted to BrainVision float32 files in BIDS iEEG format.",
+  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to speech, used to examine the linear phase property of speech envelope tracking responses in Heschl's gyrus and the superior temporal gyrus. Data are provided at 128 Hz with eight concatenated speech trials per participant, along with the speech envelope and contact information. Contacts with and without epileptic spikes are marked separately. This is a BIDS conversion of the authors' OSF release.",
+  "methods_description": "Intracranial SEEG was recorded from patients listening to eight speech trials. The authors preprocessed the signals and downsampled them to 128 Hz. Trials were concatenated per subject, and the speech envelope is included as a MISC channel. Contacts with epileptic spikes are marked as bad channels. Data were converted to BrainVision float32 format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,6 +30,9 @@
       "term": "SEEG"
     },
     {
+      "term": "intracranial EEG"
+    },
+    {
       "term": "speech envelope tracking"
     },
     {
@@ -44,7 +47,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     },
     {
-      "term": "intracranial EEG"
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
     }
   ],
   "related_identifiers": [
@@ -88,5 +93,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "cdfdaf8a3ef0a8f0383246f6dbc718da54987bf7679f264c1cc316f89381b0cc"
+  "source_hash": "dae0460fac82679428a819050c7a3495386207325e21aaca517c9d50128fb673"
 }
