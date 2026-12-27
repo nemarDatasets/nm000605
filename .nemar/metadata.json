@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SEEG_linear_phase_property",
-  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients who listened to speech, released as a BIDS conversion of the OSF project associated with a study of the linear phase property of speech envelope tracking responses in Heschl's gyrus and superior temporal gyrus. Each run concatenates 8 speech trials sampled at 128 Hz and includes the speech envelope as a channel. Contacts with and without epileptic spikes are flagged in the channel table.",
-  "methods_description": "Authors' preprocessed SEEG downsampled to 128 Hz, with 8 speech trials concatenated per subject. Contacts without epileptic spikes and contacts with epileptic spikes were stored separately in the release and merged here, together with the speech envelope, into one BrainVision float32 run per subject.",
+  "description": "Preprocessed stereo-electroencephalography (SEEG) recordings from 19 clinical participants who listened to speech, released as a BIDS conversion of the OSF project associated with a study of speech envelope tracking. The data support analysis of the linear phase property of envelope-tracking responses in Heschl's gyrus and the superior temporal gyrus. Each run concatenates eight speech trials sampled at 128 Hz, with contact coordinates and the speech envelope included.",
+  "methods_description": "SEEG was recorded from clinical patients during presentation of eight speech trials. The authors preprocessed the signals to 128 Hz, with contacts with and without epileptic spikes stored separately. Trials were concatenated, and the speech envelope was added as a MISC channel. The data were converted to BrainVision float32 files in BIDS iEEG format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,15 +39,12 @@
       "term": "superior temporal gyrus"
     },
     {
-      "term": "auditory cortex"
+      "term": "Auditory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     },
     {
       "term": "intracranial EEG"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -91,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "18eb9136ee1f4db6ccff68160871a9f0ceee36015b26389279cfd78228d65133"
+  "source_hash": "cdfdaf8a3ef0a8f0383246f6dbc718da54987bf7679f264c1cc316f89381b0cc"
 }
