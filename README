@@ -1,4 +1,4 @@
-# SEEG_linear_phase_property
+# SEEG_linear_phase_property: Preprocessed intracranial SEEG recordings of speech envelope tracking in Heschl's gyrus and superior temporal gyrus
 
 The original source files are not part of this NEMAR copy: `sourcedata/` was removed on 2026-12-25. They remain available from the OSF project (https://osf.io/jaq8e/).
 
@@ -42,9 +42,9 @@ the two release README files are not included here; obtain them from the OSF pro
 
 ## Ethics
 
-The OSF project carries no ethics statement. The associated paper (doi:10.1016/j.cortex.2025.02.015) could not be read in full
-while preparing this version, so no approval is quoted here and `EthicsApprovals` is left out of dataset_description.json.
-Please consult the paper for its ethics and consent statement.
+From *Cortex* 186:1–10 (2025), doi:10.1016/j.cortex.2025.02.015:
+
+> "The written informed consent was provided by all participants. The study was approved by the Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326)."
 
 ## Directory layout
 

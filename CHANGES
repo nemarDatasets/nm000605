@@ -1,3 +1,8 @@
+1.0.5	2026-12-27
+  - Added verified verbatim ethics approval and consent quote from Cortex 186:1-10 (2025), doi:10.1016/j.cortex.2025.02.015 (Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University, Ref. 2017-326) to dataset_description.json EthicsApprovals and README Ethics section.
+  - Restored all 38 flattened /annex/objects/ pointers to mode-120000 git-annex symlinks and regenerated regular-Git derivatives/neuralreport/ (qc_passed=True, 19/19 sEEG recordings).
+  - Updated dataset Name, .nemar/metadata.json title, and README H1 with descriptive suffix matching the upstream OSF title prefix.
+
 1.0.4	2026-12-25
   - README, dataset_description.json and code/README.md no longer describe sourcedata/ as shipped; the source files are available from the OSF project.
   - Removed the release_id column from participants.tsv; participants.json now documents participant_id.

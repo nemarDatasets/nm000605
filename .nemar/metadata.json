@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "SEEG_linear_phase_property",
+  "title": "SEEG_linear_phase_property: Preprocessed intracranial SEEG recordings of speech envelope tracking in Heschl's gyrus and superior temporal gyrus",
   "description": "Preprocessed stereo-electroencephalography (SEEG) recordings from 19 clinical participants who listened to speech, released as a BIDS conversion of the OSF project associated with a study of speech envelope tracking. The data support analysis of the linear phase property of envelope-tracking responses in Heschl's gyrus and the superior temporal gyrus. Each run concatenates eight speech trials sampled at 128 Hz, with contact coordinates and the speech envelope included.",
   "methods_description": "SEEG was recorded from clinical patients during presentation of eight speech trials. The authors preprocessed the signals to 128 Hz, with contacts with and without epileptic spikes stored separately. Trials were concatenated, and the speech envelope was added as a MISC channel. The data were converted to BrainVision float32 files in BIDS iEEG format.",
   "license": "CC-BY-4.0",
