@@ -1,4 +1,5 @@
 1.0.7	2026-12-27
+  - Described the missing values in the 136 channels marked bad in README. No recording changed.
   - Corrected the OSF registry creator note in README and CHANGES to match DataCite (10.17605/osf.io/jaq8e): creator "Wenyuan" (https://osf.io/kgv7t; co-author Wenyuan Yu), while Authors credits all nine authors of Cortex 186:1-10 (2025).
 
 1.0.6	2026-12-27

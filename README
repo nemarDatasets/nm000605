@@ -33,6 +33,7 @@ Paper: "Linear phase property of speech envelope tracking response in Heschl's g
   for all 19 subjects (its rows match the data rows for every subject). Coordinates are as released (space not stated).
 - Values: float32 of the release float64 (relative error <= 6e-8, code/precision_report.json).
 - Flat (constant) spans: some spans are flat on all contacts, as released.
+- Missing values: 136 channels in 10 recordings contain missing values (NaN), in 0.3 % to 53 % of their samples: `sub-02` (40), `sub-08` (6), `sub-11` (5), `sub-16` (17), `sub-17` (13), `sub-18` (27), `sub-19` (2), `sub-20` (4), `sub-21` (3), `sub-22` (19). These are exactly the channels with status `bad`; no other channel has missing values. Replace or skip them before filtering.
 
 ## Not included
 
