@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SEEG_linear_phase_property: Preprocessed intracranial SEEG recordings of speech envelope tracking in Heschl's gyrus and superior temporal gyrus",
-  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to speech, used to examine the linear phase property of speech envelope tracking responses in Heschl's gyrus and the superior temporal gyrus. Data are provided at 128 Hz with eight concatenated speech trials per participant, along with the speech envelope and contact information. Contacts with and without epileptic spikes are marked separately. This is a BIDS conversion of the authors' OSF release.",
-  "methods_description": "Intracranial SEEG was recorded from patients listening to eight speech trials. The authors preprocessed the signals and downsampled them to 128 Hz. Trials were concatenated per subject, and the speech envelope is included as a MISC channel. Contacts with epileptic spikes are marked as bad channels. Data were converted to BrainVision float32 format.",
+  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to speech, used to study the speech envelope tracking response in Heschl's gyrus and superior temporal gyrus. The data are the authors' preprocessed signals at 128 Hz, with eight speech trials concatenated per participant, plus the speech envelope and contact information. This is a BIDS conversion of the OSF project accompanying the Cortex 2025 paper on the linear phase property of the tracking response.",
+  "methods_description": "Intracranial SEEG was recorded while participants listened to eight speech trials. The authors preprocessed the signals and downsampled them to 128 Hz. Contacts with and without epileptic spikes were stored separately. Each run was converted to BrainVision float32 format with the speech envelope included as a MISC channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -47,9 +47,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     },
     {
-      "term": "Speech Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
+      "term": "phase"
     }
   ],
   "related_identifiers": [
@@ -93,5 +91,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "dae0460fac82679428a819050c7a3495386207325e21aaca517c9d50128fb673"
+  "source_hash": "5967f342a3c31709cf876fcc4059769fc22abc2546d426878bb565fecf37fcc4"
 }
