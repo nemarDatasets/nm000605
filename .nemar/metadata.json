@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SEEG_linear_phase_property: Preprocessed intracranial SEEG recordings of speech envelope tracking in Heschl's gyrus and superior temporal gyrus",
-  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to speech, used to study the speech envelope tracking response in Heschl's gyrus and superior temporal gyrus. The data are the authors' preprocessed signals at 128 Hz, with eight speech trials concatenated per subject and the speech envelope included as a channel. Contacts with and without epileptic spikes are marked separately, and contact coordinates are provided.",
-  "methods_description": "Intracranial SEEG was recorded while participants listened to eight speech trials. The authors preprocessed the signals and downsampled them to 128 Hz. The trials were concatenated per subject and converted to BIDS BrainVision float32 format. Contacts with epileptic spikes are flagged as bad, and the speech envelope is stored as a MISC channel.",
+  "description": "Preprocessed stereo-EEG (SEEG) recordings from 19 epilepsy patients listening to speech, used to study the speech envelope tracking response in Heschl's gyrus and superior temporal gyrus. The data are the authors' preprocessed signals at 128 Hz, with eight speech trials concatenated per participant. Contacts with and without epileptic spikes are separated, and the speech envelope is included as a channel. The dataset accompanies a study of the linear phase property of the envelope tracking response.",
+  "methods_description": "Intracranial SEEG was recorded while participants listened to eight speech trials. The authors preprocessed the signals and downsampled them to 128 Hz. Trials were concatenated per subject, and contacts with epileptic spikes were separated from those without. Data were converted to BIDS as BrainVision float32 files with the speech envelope as an additional channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -93,5 +93,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4d934c1fd1eb6751970b3c0e2c09c78172730e942846cd94815ebea1efc0c4ea"
+  "source_hash": "85a34e0b989ed9108846f664ac3c943f767a8cec592bf133312a22552930b9be"
 }
